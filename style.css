@@ -79,13 +79,22 @@ body {
   margin-bottom: 4px;
 }
 
-.clause-children.open {
+.clause-children.open,
+.sub-children.open {
   display: block;
+}
+
+.sub-children {
+  display: none;
+  padding-left: 18px;
+  margin-top: 2px;
+  margin-bottom: 4px;
 }
 
 /* ── Sub-clause ───────────────────────────────────── */
 .sub-block {
   display: flex;
+  flex-direction: column;
   align-items: flex-start;
   position: relative;
   margin-bottom: 1px;
