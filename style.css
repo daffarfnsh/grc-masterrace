@@ -200,18 +200,59 @@ body {
   flex-shrink: 0;
 }
 
+/* ── Deliverable Tag Variants ─────────────────────── */
 .del-tag {
   font-size: 11px;
   padding: 3px 10px;
   border-radius: 5px;
+  white-space: nowrap;
+}
+
+.del-tag.p {
   background: #1a2535;
   color: #7aaede;
   border: 0.5px solid #2a3f5f;
-  white-space: nowrap;
+}
+
+.del-tag.e {
+  background: #1a2e1a;
+  color: #6dbe6d;
+  border: 0.5px solid #2a5f2a;
+}
+
+.del-tag.i {
+  background: #2e2210;
+  color: #e0a84a;
+  border: 0.5px solid #5f4010;
+}
+
+.del-tag.o {
+  background: #221a35;
+  color: #9b8ae0;
+  border: 0.5px solid #3f2a6f;
 }
 
 .no-del {
   font-size: 11px;
   color: #444444;
   font-style: italic;
+}
+
+/* ── Legend ───────────────────────────────────────── */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 2rem;
+}
+
+/* ── Legend Label ───────────────────────────────────── */
+.legend-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #555555;
+  margin-bottom: 0rem;
+
 }
