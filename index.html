@@ -122,7 +122,7 @@
         num: "8", title: "Operation",
         subs: [
           { num: "<b>8.1</b>", title: "<b>Operational planning and control*</b>", deliverables: [
-            {label: "IT Operational Policy and Procedure", type: "p"},
+            {label: "IT Operational Policy and Procedure", type: "p"}
           ] },
           { num: "<b>8.2</b>", title: "<b>Information security risk assessment*</b>", deliverables: [
             {label: "Risk Register", type: "p"},
@@ -169,43 +169,154 @@
       {
         num: "A.5", title: "Organizational Controls",
         subs: [
-          { num: "A.5.1", title: "Policies for information security", deliverables: [] },
-          { num: "A.5.2", title: "Information security roles and responsibilities", deliverables: [] },
-          { num: "A.5.3", title: "Segregation of duties", deliverables: [] },
-          { num: "A.5.4", title: "Management responsibilities", deliverables: [] },
-          { num: "A.5.5", title: "Contact with authorities", deliverables: [] },
-          { num: "A.5.6", title: "Contact with special interest groups", deliverables: [] },
-          { num: "A.5.7", title: "Threat intelligence", deliverables: [] },
-          { num: "A.5.8", title: "Information security in project management", deliverables: [] },
-          { num: "A.5.9", title: "Inventory of information and other associated assets", deliverables: [] },
-          { num: "A.5.10", title: "Acceptable use of information and other associated assets", deliverables: [] },
-          { num: "A.5.11", title: "Return of assets", deliverables: [] },
-          { num: "A.5.12", title: "Classification of information", deliverables: [] },
-          { num: "A.5.13", title: "Labelling of information", deliverables: [] },
-          { num: "A.5.14", title: "Information transfer", deliverables: [] },
-          { num: "A.5.15", title: "Access control", deliverables: [] },
-          { num: "A.5.16", title: "Identity management", deliverables: [] },
-          { num: "A.5.17", title: "Authentication information", deliverables: [] },
-          { num: "A.5.18", title: "Access rights", deliverables: [] },
-          { num: "A.5.19", title: "Information security in supplier relationships", deliverables: [] },
-          { num: "A.5.20", title: "Addressing information security within supplier agreements", deliverables: [] },
-          { num: "A.5.21", title: "Managing information security in the ICT supply chain", deliverables: [] },
-          { num: "A.5.22", title: "Monitoring, review and change management of supplier services", deliverables: [] },
-          { num: "A.5.23", title: "Information security for use of cloud services", deliverables: [] },
-          { num: "A.5.24", title: "Information security incident management planning and preparation", deliverables: [] },
-          { num: "A.5.25", title: "Assessment and decision on information security events", deliverables: [] },
-          { num: "A.5.26", title: "Response to information security incidents", deliverables: [] },
-          { num: "A.5.27", title: "Learning from information security incidents", deliverables: [] },
-          { num: "A.5.28", title: "Collection of evidence", deliverables: [] },
-          { num: "A.5.29", title: "Information security during disruption", deliverables: [] },
-          { num: "A.5.30", title: "ICT readiness for business continuity", deliverables: [] },
-          { num: "A.5.31", title: "Legal, statutory, regulatory and contractual requirements", deliverables: [] },
-          { num: "A.5.32", title: "Intellectual property rights", deliverables: [] },
-          { num: "A.5.33", title: "Protection of records", deliverables: [] },
-          { num: "A.5.34", title: "Privacy and protection of personally identifiable information", deliverables: [] },
-          { num: "A.5.35", title: "Independent review of information security", deliverables: [] },
-          { num: "A.5.36", title: "Compliance with policies, rules and standards for information security", deliverables: [] },
-          { num: "A.5.37", title: "Documented operating procedures", deliverables: [] }
+          { num: "A.5.1", title: "Policies for information security", deliverables: [
+            {label: "IS Policy", type: "p"}
+          ] },
+          { num: "A.5.2", title: "Information security roles and responsibilities", deliverables: [
+            {label: "CSIRT Structure", type: "p"}
+          ] },
+          { num: "A.5.3", title: "Segregation of duties", deliverables: [
+            {label: "RACI Matrix", type: "p"}
+          ] },
+          { num: "A.5.4", title: "Management responsibilities", deliverables: [
+            {label: "ISMS Commitment Letter (Signed by Director)", type: "p"},
+            {label: "Socialization of Policies and Procedures", type: "e"}
+          ] },
+          { num: "A.5.5", title: "Contact with authorities", deliverables: [
+            {label: "List of Emergency Contacts", type: "p"}
+          ] },
+          { num: "A.5.6", title: "Contact with special interest groups", deliverables: [
+            {label: "List of Affiliated IS Groups", type: "p"}
+          ] },
+          { num: "A.5.7", title: "Threat intelligence", deliverables: [
+            {label: "Threat Intelligence Topic-Specific Policy", type: "p"},
+            {label: "Threat Intelligence Tools", type: "e"}
+          ] },
+          { num: "A.5.8", title: "Information security in project management", deliverables: [
+            {label: "Information Security Risks in Project Planning", type: "e"},
+            {label: "BRD (with Information Security Requirements)", type: "e"},
+          ] },
+          { num: "A.5.9", title: "Inventory of information and other associated assets", deliverables: [
+            {label: "Asset Register", type: "e"}
+          ] },
+          { num: "A.5.10", title: "Acceptable use of information and other associated assets", deliverables: [
+            {label: "Acceptable Use Topic-Specific Policy", type: "p"},
+            {label: "Employee NDA/Contract Sample", type: "e"}
+          ] },
+          { num: "A.5.11", title: "Return of assets", deliverables: [
+            {label: "Return of Assets Topic-Specific Policy", type: "p"},
+            {label: "Asset Clearance Form Sample", type: "e"}
+          ] },
+          { num: "A.5.12", title: "Classification of information", deliverables: [
+            {label: "Information Classification Topic-Specific Policy", type: "p"},
+            {label: "Information Classification Scheme", type: "i"}
+          ] },
+          { num: "A.5.13", title: "Labelling of information", deliverables: [
+            {label: "Information Labelling Sample", type: "e"}
+          ] },
+          { num: "A.5.14", title: "Information transfer", deliverables: [
+            {label: "Information Transfer Topic-Specific Policy", type: "p"},
+            {label: "Transfer of Asset Documentation", type: "e"},
+            {label: "Secure File Transfer Procedure", type: "e"}
+          ] },
+          { num: "A.5.15", title: "Access control", deliverables: [
+            {label: "Access Control Topic-Specific Policy", type: "p"},
+            {label: "User Access Matrix Sample", type: "e"},
+            {label: "Physical Access Matrix Sample", type: "e"}
+          ] },
+          { num: "A.5.16", title: "Identity management", deliverables: [
+            {label: "Identity Management Topic-Specific Policy", type: "p"},
+            {label: "Identity and Access Management (IAM) Tools", type: "e"},
+            {label: "Account Provisioning and Deprovisioning Sample", type: "e"}
+          ] },
+          { num: "A.5.17", title: "Authentication information", deliverables: [
+            {label: "Authentication Information Topic-Specific Policy", type: "p"},
+            {label: "Password Policy", type: "p"},
+            {label: "Password Complexity Requirements", type: "i"},
+            {label: "Sample of MFA Implementation", type: "e"}
+          ] },
+          { num: "A.5.18", title: "Access rights", deliverables: [
+            {label: "Access Control Topic-Specific Policy", type: "p"},
+            {label: "User Access Provisioning and Deprovisioning Sample", type: "e"},
+            {label: "Access Request Form Sample", type: "e"}
+          ] },
+          { num: "A.5.19", title: "Information security in supplier relationships", deliverables: [
+            {label: "Supplier Relationship Policy", type: "p"},
+            {label: "Procurement Procedure", type: "e"},
+            {label: "Supplier NDA Sample", type: "e"}
+          ] },
+          { num: "A.5.20", title: "Addressing information security within supplier agreements", deliverables: [
+            {label: "Information Security Clause in NDAs or Contracts", type: "e"}
+          ] },
+          { num: "A.5.21", title: "Managing information security in the ICT supply chain", deliverables: [
+            {label: "Supplier Relationship Policy", type: "p"},
+            {label: "Procurement Procedure", type: "e"},
+            {label: "Information Security Clause in NDAs or Contracts", type: "e"}
+          ] },
+          { num: "A.5.22", title: "Monitoring, review and change management of supplier services", deliverables: [
+            {label: "Supplier Performance Review Template", type: "e"},
+            {label: "Supplier Evaluation Form Sample", type: "e"}
+          ] },
+          { num: "A.5.23", title: "Information security for use of cloud services", deliverables: [
+            {label: "Cloud Services Topic-Specific Policy", type: "p"},
+            {label: "Cloud Provider NDA or Contract Sample", type: "e"},
+            {label: "Cloud Service Provider Assessment Checklist", type: "e"}
+          ] },
+          { num: "A.5.24", title: "Information security incident management planning and preparation", deliverables: [
+            {label: "Incident Response Plan", type: "p"},
+            {label: "Call Tree & Escalation Plan", type: "p"},
+            {label: "Event Classification Scheme", type: "i"},
+            {label: "Incident Response Team", type: "i"}
+          ] },
+          { num: "A.5.25", title: "Assessment and decision on information security events", deliverables: [
+            {label: "Event Classification Scheme", type: "i"},
+            {label: "Incident Response Team", type: "i"}
+          ] },
+          { num: "A.5.26", title: "Response to information security incidents", deliverables: [
+            {label: "Incident Response Plan", type: "p"},
+            {label: "Call Tree & Escalation Plan", type: "p"}
+          ] },
+          { num: "A.5.27", title: "Learning from information security incidents", deliverables: [
+            {label: "Post-Incident Review Report", type: "e"}
+          ] },
+          { num: "A.5.28", title: "Collection of evidence", deliverables: [
+            {label: "Evidence Collection Policy", type: "p"},
+            {label: "Evidence Logs (Incident)", type: "e"}
+          ] },
+          { num: "A.5.29", title: "Information security during disruption", deliverables: [
+            {label: "Business Continuity Plan", type: "p"},
+            {label: "Business Impact Analysis (BIA)", type: "e"}
+          ] },
+          { num: "A.5.30", title: "ICT readiness for business continuity", deliverables: [
+            {label: "IT Disaster Recovery Plan", type: "p"},
+            {label: "Switchover or Failover Simulation", type: "e"},
+            {label: "RTO and RPO Values", type: "i"}
+          ] },
+          { num: "A.5.31", title: "Legal, statutory, regulatory and contractual requirements", deliverables: [
+            {label: "List of Applicable Laws and Regulations", type: "p"},
+          ] },
+          { num: "A.5.32", title: "Intellectual property rights", deliverables: [
+            {label: "Intellectual Property Rights Topic-Specific Policy", type: "p"},
+            {label: "Intellectual Property Clause in NDAs or Contracts", type: "e"}
+          ] },
+          { num: "A.5.33", title: "Protection of records", deliverables: [
+            {label: "Record Management Topic-Specific Policy", type: "p"},
+            {label: "Record Disposal Sample", type: "e"},
+            {label: "Retention Schedule or Period", type: "i"}
+          ] },
+          { num: "A.5.34", title: "Privacy and protection of personally identifiable information", deliverables: [
+            {label: "Data Protection and Privacy Policy (PDP)", type: "p"}
+          ] },
+          { num: "A.5.35", title: "Independent review of information security", deliverables: [
+            {label: "Internal Audit Report", type: "e"},
+            {label: "Penetration Testing Report", type: "e"}
+          ] },
+          { num: "A.5.36", title: "Compliance with policies, rules and standards for information security", deliverables: [
+            {label: "Nonconformity Report and Actions", type: "e"},
+          ] },
+          { num: "A.5.37", title: "Documented operating procedures", deliverables: [
+            {label: "IT Operational Policy and Procedure", type: "p"}
+          ] }
         ]
       },
       {
