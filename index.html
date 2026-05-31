@@ -155,7 +155,7 @@
         num: "10", title: "Improvement",
         subs: [
           { num: "10.1", title: "Continual improvement", deliverables: [
-            {label: "Continual Improvement Topic-Specific Policy", type: "p"},
+            {label: "Continual Improvement Policy", type: "p"},
           ] },
           { num: "<b>10.2</b>", title: "<b>Nonconformity and corrective action*</b>", deliverables: [
             {label: "Nonconformity Report", type: "p"},
@@ -190,7 +190,7 @@
             {label: "List of Affiliated IS Groups", type: "p"}
           ] },
           { num: "A.5.7", title: "Threat intelligence", deliverables: [
-            {label: "Threat Intelligence Topic-Specific Policy", type: "p"},
+            {label: "Threat Intelligence Policy", type: "p"},
             {label: "Threat Intelligence Tools", type: "e"}
           ] },
           { num: "A.5.8", title: "Information security in project management", deliverables: [
@@ -201,43 +201,43 @@
             {label: "Asset Register", type: "e"}
           ] },
           { num: "A.5.10", title: "Acceptable use of information and other associated assets", deliverables: [
-            {label: "Acceptable Use Topic-Specific Policy", type: "p"},
+            {label: "Acceptable Use Policy", type: "p"},
             {label: "Employee NDA/Contract Sample", type: "e"}
           ] },
           { num: "A.5.11", title: "Return of assets", deliverables: [
-            {label: "Return of Assets Topic-Specific Policy", type: "p"},
+            {label: "Return of Assets Policy", type: "p"},
             {label: "Asset Clearance Form Sample", type: "e"}
           ] },
           { num: "A.5.12", title: "Classification of information", deliverables: [
-            {label: "Information Classification Topic-Specific Policy", type: "p"},
+            {label: "Information Classification Policy", type: "p"},
             {label: "Information Classification Scheme", type: "i"}
           ] },
           { num: "A.5.13", title: "Labelling of information", deliverables: [
             {label: "Information Labelling Sample", type: "e"}
           ] },
           { num: "A.5.14", title: "Information transfer", deliverables: [
-            {label: "Information Transfer Topic-Specific Policy", type: "p"},
+            {label: "Information Transfer Policy", type: "p"},
             {label: "Transfer of Asset Documentation", type: "e"},
             {label: "Secure File Transfer Procedure", type: "e"}
           ] },
           { num: "A.5.15", title: "Access control", deliverables: [
-            {label: "Access Control Topic-Specific Policy", type: "p"},
+            {label: "Access Control Policy", type: "p"},
             {label: "User Access Matrix Sample", type: "e"},
             {label: "Physical Access Matrix Sample", type: "e"}
           ] },
           { num: "A.5.16", title: "Identity management", deliverables: [
-            {label: "Identity Management Topic-Specific Policy", type: "p"},
+            {label: "Identity Management Policy", type: "p"},
             {label: "Identity and Access Management (IAM) Tools", type: "e"},
             {label: "Account Provisioning and Deprovisioning Sample", type: "e"}
           ] },
           { num: "A.5.17", title: "Authentication information", deliverables: [
-            {label: "Authentication Information Topic-Specific Policy", type: "p"},
+            {label: "Authentication Information Policy", type: "p"},
             {label: "Password Policy", type: "p"},
             {label: "Password Complexity Requirements", type: "i"},
             {label: "Sample of MFA Implementation", type: "e"}
           ] },
           { num: "A.5.18", title: "Access rights", deliverables: [
-            {label: "Access Control Topic-Specific Policy", type: "p"},
+            {label: "Access Control Policy", type: "p"},
             {label: "User Access Provisioning and Deprovisioning Sample", type: "e"},
             {label: "Access Request Form Sample", type: "e"}
           ] },
@@ -259,7 +259,7 @@
             {label: "Supplier Evaluation Form Sample", type: "e"}
           ] },
           { num: "A.5.23", title: "Information security for use of cloud services", deliverables: [
-            {label: "Cloud Services Topic-Specific Policy", type: "p"},
+            {label: "Cloud Services  Policy", type: "p"},
             {label: "Cloud Provider NDA or Contract Sample", type: "e"},
             {label: "Cloud Service Provider Assessment Checklist", type: "e"}
           ] },
@@ -297,11 +297,11 @@
             {label: "List of Applicable Laws and Regulations", type: "p"},
           ] },
           { num: "A.5.32", title: "Intellectual property rights", deliverables: [
-            {label: "Intellectual Property Rights Topic-Specific Policy", type: "p"},
+            {label: "Intellectual Property Rights  Policy", type: "p"},
             {label: "Intellectual Property Clause in NDAs or Contracts", type: "e"}
           ] },
           { num: "A.5.33", title: "Protection of records", deliverables: [
-            {label: "Record Management Topic-Specific Policy", type: "p"},
+            {label: "Record Management Policy", type: "p"},
             {label: "Record Disposal Sample", type: "e"},
             {label: "Retention Schedule or Period", type: "i"}
           ] },
@@ -389,7 +389,9 @@
             {label: "Screensaver Timeout Configurations", type: "i"},
             {label: "Clear Desk and Clear Screen Implementation", type: "o"}
           ] },
-          { num: "A.7.8", title: "Equipment siting and protection", deliverables: [] },
+          { num: "A.7.8", title: "Equipment siting and protection", deliverables: [
+            {label: "DC/DRC Controls", type: "o"}
+          ] },
           { num: "A.7.9", title: "Security of assets off-premises", deliverables: [
               {label: "BYOD Policy", type: "p"},
               {label: "Off-premise Asset Risk Assessment", type: "e"},
@@ -421,30 +423,88 @@
         subs: [
           { num: "A.8.1", title: "User endpoint devices", deliverables: [
             {label: "Endpoint Protection Tools", type: "e"},
-            {label: "User Endpoint Inventory", type: "e"}
+            {label: "User Endpoint Register", type: "e"}
           ] },
-          { num: "A.8.2", title: "Privileged access rights", deliverables: [] },
-          { num: "A.8.3", title: "Information access restriction", deliverables: [] },
-          { num: "A.8.4", title: "Access to source code", deliverables: [] },
-          { num: "A.8.5", title: "Secure authentication", deliverables: [] },
-          { num: "A.8.6", title: "Capacity management", deliverables: [] },
-          { num: "A.8.7", title: "Protection against malware", deliverables: [] },
-          { num: "A.8.8", title: "Management of technical vulnerabilities", deliverables: [] },
-          { num: "A.8.9", title: "Configuration management", deliverables: [] },
-          { num: "A.8.10", title: "Information deletion", deliverables: [] },
-          { num: "A.8.11", title: "Data masking", deliverables: [] },
-          { num: "A.8.12", title: "Data leakage prevention", deliverables: [] },
-          { num: "A.8.13", title: "Information backup", deliverables: [] },
-          { num: "A.8.14", title: "Redundancy of information processing facilities", deliverables: [] },
-          { num: "A.8.15", title: "Logging", deliverables: [] },
-          { num: "A.8.16", title: "Monitoring activities", deliverables: [] },
-          { num: "A.8.17", title: "Clock synchronisation", deliverables: [] },
+          { num: "A.8.2", title: "Privileged access rights", deliverables: [
+            {label: "Privileged Access Register", type: "e"},
+            {label: "PAM Tools", type: "i"},
+            {label: "PAM Tools Observation", type: "o"}
+          ] },
+          { num: "A.8.3", title: "Information access restriction", deliverables: [
+            {label: "Access Control Policy", type: "p"},
+            {label: "User Access Matrix Sample", type: "e"},
+            {label: "Physical Access Matrix Sample", type: "e"}
+          ] },
+          { num: "A.8.4", title: "Access to source code", deliverables: [
+            {label: "Git Repository Access List", type: "e"}
+          ] },
+          { num: "A.8.5", title: "Secure authentication", deliverables: [
+            {label: "Authentication Information Policy", type: "p"},
+            {label: "Sample of MFA Implementation", type: "e"},
+            {label: "Password Complexity Requirements", type: "i"}
+          ] },
+          { num: "A.8.6", title: "Capacity management", deliverables: [
+            {label: "Monthly Colocation Report", type: "e"},
+            {label: "Monthly DC/DRC Report", type: "e"},
+            {label: "Cloud Resource Usage Report", type: "e"}
+          ] },
+          { num: "A.8.7", title: "Protection against malware", deliverables: [
+            {label: "Anti-Malware Tools", type: "e"},
+            {label: "Anti-Malware Tools Review", type: "e"},
+            {label: "Malware Awareness Socialization", type: "e"}
+          ] },
+          { num: "A.8.8", title: "Management of technical vulnerabilities", deliverables: [
+            {label: "Vulnerability Management Policy", type: "p"},
+            {label: "Penetration Testing Report", type: "e"}
+          ] },
+          { num: "A.8.9", title: "Configuration management", deliverables: [
+            {label: "Configuration Management Policy", type: "p"},
+            {label: "Configuration Templates or Baselines", type: "p"},
+            {label: "Configuration Checklist Implementation", type: "e"}
+          ] },
+          { num: "A.8.10", title: "Information deletion", deliverables: [
+            {label: "Data Retention and Deletion Policy", type: "p"},
+            {label: "Data Deletion Records", type: "e"}
+          ] },
+          { num: "A.8.11", title: "Data masking", deliverables: [
+            {label: "Data Masking Configuration", type: "e"},
+            {label: "Encryption of PII in Database", type: "e"}
+          ] },
+          { num: "A.8.12", title: "Data leakage prevention", deliverables: [
+            {label: "Data Leakage Prevention (DLP) Policy", type: "p"},  
+            {label: "DLP Tools", type: "e"},
+            {label: "Email Filtering", type: "e"},
+            {label: "Removable Media (USB) Restrictions", type: "e"}
+          ] },
+          { num: "A.8.13", title: "Information backup", deliverables: [
+            {label: "Backup Policy", type: "p"},
+            {label: "Backup Restoration Tests", type: "e"},
+            {label: "Backup Schedule", type: "i"}
+          ] },
+          { num: "A.8.14", title: "Redundancy of information processing facilities", deliverables: [
+            {label: "Switchover or Failover Simulation", type: "e"},
+            {label: "RTO and RPO Values", type: "i"}
+          ] },
+          { num: "A.8.15", title: "Logging", deliverables: [
+            {label: "Logging Policy", type: "p"},
+            {label: "Sample of Log Records", type: "e"}
+          ] },
+          { num: "A.8.16", title: "Monitoring activities", deliverables: [
+            {label: "SIEM/Monitoring Tools", type: "e"}
+          ] },
+          { num: "A.8.17", title: "Clock synchronisation", deliverables: [
+            {label: "NTP Configuration", type: "e"},
+            {label: "Observation of Systems", type: "o"}
+          ] },
           { num: "A.8.18", title: "Use of privileged utility programs", deliverables: [] },
           { num: "A.8.19", title: "Installation of software on operational systems", deliverables: [] },
           { num: "A.8.20", title: "Networks security", deliverables: [] },
           { num: "A.8.21", title: "Security of network services", deliverables: [] },
           { num: "A.8.22", title: "Segregation of networks", deliverables: [] },
-          { num: "A.8.23", title: "Web filtering", deliverables: [] },
+          { num: "A.8.23", title: "Web filtering", deliverables: [
+            {label: "Web Filtering Policy", type: "p"},
+            {label: "Web Filtering Implementation", type: "e"}
+          ] },
           { num: "A.8.24", title: "Use of cryptography", deliverables: [] },
           { num: "A.8.25", title: "Secure development life cycle", deliverables: [] },
           { num: "A.8.26", title: "Application security requirements", deliverables: [] },
