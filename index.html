@@ -170,7 +170,8 @@
         num: "A.5", title: "Organizational Controls",
         subs: [
           { num: "A.5.1", title: "Policies for information security", deliverables: [
-            {label: "IS Policy", type: "p"}
+            {label: "IS Policy", type: "p"},
+            {label: "Socialization of Policies and Procedures", type: "e"}
           ] },
           { num: "A.5.2", title: "Information security roles and responsibilities", deliverables: [
             {label: "CSIRT Structure", type: "p"}
@@ -359,26 +360,69 @@
       {
         num: "A.7", title: "Physical Controls",
         subs: [
-          { num: "A.7.1", title: "Physical security perimeters", deliverables: [] },
-          { num: "A.7.2", title: "Physical entry", deliverables: [] },
-          { num: "A.7.3", title: "Securing offices, rooms and facilities", deliverables: [] },
-          { num: "A.7.4", title: "Physical security monitoring", deliverables: [] },
-          { num: "A.7.5", title: "Protecting against physical and environmental threats", deliverables: [] },
-          { num: "A.7.6", title: "Working in secure areas", deliverables: [] },
-          { num: "A.7.7", title: "Clear desk and clear screen", deliverables: [] },
+          { num: "A.7.1", title: "Physical security perimeters", deliverables: [
+            {label: "Building Floor Plan", type: "e"},
+            {label: "Defined Security Perimeters", type: "i"}
+          ] },
+          { num: "A.7.2", title: "Physical entry", deliverables: [
+            {label: "Visitor Log Sample", type: "e"},
+            {label: "Access Point Mechanism", type: "o"},
+            {label: "Reception Area", type: "o"}
+          ] },
+          { num: "A.7.3", title: "Securing offices, rooms and facilities", deliverables: [
+            {label: "Defined Secure Areas", type: "i"},
+            {label: "Access Point Mechanism", type: "o"}
+          ] },
+          { num: "A.7.4", title: "Physical security monitoring", deliverables: [
+            {label: "CCTV Implementation", type: "e"},
+            {label: "CCTV Retention Period", type: "i"}
+          ] },
+          { num: "A.7.5", title: "Protecting against physical and environmental threats", deliverables: [
+            {label: "Environmental Threat Risk Assessment", type: "e"},
+            {label: "Emergency Exits", type: "o"}
+          ] },
+          { num: "A.7.6", title: "Working in secure areas", deliverables: [
+            {label: "Secure Awareness in Secure Areas", type: "p"}
+          ] },
+          { num: "A.7.7", title: "Clear desk and clear screen", deliverables: [
+            {label: "Clear Desk and Clear Screen Policy", type: "p"},
+            {label: "Screensaver Timeout Configurations", type: "i"},
+            {label: "Clear Desk and Clear Screen Implementation", type: "o"}
+          ] },
           { num: "A.7.8", title: "Equipment siting and protection", deliverables: [] },
-          { num: "A.7.9", title: "Security of assets off-premises", deliverables: [] },
-          { num: "A.7.10", title: "Storage media", deliverables: [] },
-          { num: "A.7.11", title: "Supporting utilities", deliverables: [] },
-          { num: "A.7.12", title: "Cabling security", deliverables: [] },
-          { num: "A.7.13", title: "Equipment maintenance", deliverables: [] },
-          { num: "A.7.14", title: "Secure disposal or re-use of equipment", deliverables: [] }
+          { num: "A.7.9", title: "Security of assets off-premises", deliverables: [
+              {label: "BYOD Policy", type: "p"},
+              {label: "Off-premise Asset Risk Assessment", type: "e"},
+              {label: "Remote Wiping Mechanism", type: "e"}
+          ] },
+          { num: "A.7.10", title: "Storage media", deliverables: [
+              {label: "Media Handling Procedure", type: "p"},
+              {label: "Media Acquisition Sample", type: "e"},
+              {label: "Media Disposal Sample", type: "e"}
+          ] },
+          { num: "A.7.11", title: "Supporting utilities", deliverables: [
+            {label: "Genset/UPS", type: "o"},
+            {label: "DC/DRC Facilities", type: "o"}
+          ] },
+          { num: "A.7.12", title: "Cabling security", deliverables: [
+            {label: "Cable Management Implementation", type: "o"}
+          ] },
+          { num: "A.7.13", title: "Equipment maintenance", deliverables: [
+            {label: "Maintenance Records", type: "e"}
+          ] },
+          { num: "A.7.14", title: "Secure disposal or re-use of equipment", deliverables: [
+            {label: "Asset Disposal Policy", type: "p"},
+            {label: "Asset Disposal Records", type: "e"}
+          ] }
         ]
       },
       {
         num: "A.8", title: "Technological Controls",
         subs: [
-          { num: "A.8.1", title: "User endpoint devices", deliverables: [] },
+          { num: "A.8.1", title: "User endpoint devices", deliverables: [
+            {label: "Endpoint Protection Tools", type: "e"},
+            {label: "User Endpoint Inventory", type: "e"}
+          ] },
           { num: "A.8.2", title: "Privileged access rights", deliverables: [] },
           { num: "A.8.3", title: "Information access restriction", deliverables: [] },
           { num: "A.8.4", title: "Access to source code", deliverables: [] },
