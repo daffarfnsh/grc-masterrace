@@ -24,7 +24,7 @@
   </div>
 
   <script>
-    const data = [
+    const clauseData = [
       {
         num: "4", title: "Context of the Organization",
         subs: [
@@ -297,7 +297,7 @@
             {label: "List of Applicable Laws and Regulations", type: "p"},
           ] },
           { num: "A.5.32", title: "Intellectual property rights", deliverables: [
-            {label: "Intellectual Property Rights  Policy", type: "p"},
+            {label: "Intellectual Property Rights Policy", type: "p"},
             {label: "Intellectual Property Clause in NDAs or Contracts", type: "e"}
           ] },
           { num: "A.5.33", title: "Protection of records", deliverables: [
@@ -496,26 +496,75 @@
             {label: "NTP Configuration", type: "e"},
             {label: "Observation of Systems", type: "o"}
           ] },
-          { num: "A.8.18", title: "Use of privileged utility programs", deliverables: [] },
-          { num: "A.8.19", title: "Installation of software on operational systems", deliverables: [] },
-          { num: "A.8.20", title: "Networks security", deliverables: [] },
-          { num: "A.8.21", title: "Security of network services", deliverables: [] },
-          { num: "A.8.22", title: "Segregation of networks", deliverables: [] },
+          { num: "A.8.18", title: "Use of privileged utility programs", deliverables: [
+            {label: "Privileged Access Register", type: "e"},
+            {label: "PAM Tools", type: "i"},
+            {label: "PAM Tools Observation", type: "o"}
+          ] },
+          { num: "A.8.19", title: "Installation of software on operational systems", deliverables: [
+            {label: "Software Whitelist and Blacklist", type: "e"},
+            {label: "Software Installation Request Form Sample", type: "e"}
+          ] },
+          { num: "A.8.20", title: "Networks security", deliverables: [
+            {label: "Networkin Controls Implementation", type: "e"},
+            {label: "Network Topology Diagram", type: "e"}
+          ] },
+          { num: "A.8.21", title: "Security of network services", deliverables: [
+            {label: "Hardening Standards for Network Devices", type: "p"},
+            {label: "Network Device Hardening Sample", type: "e"}
+          ] },
+          { num: "A.8.22", title: "Segregation of networks", deliverables: [
+            {label: "Network Segregation Implementation", type: "e"},
+            {label: "Network Topology Diagram", type: "e"}
+          ] },
           { num: "A.8.23", title: "Web filtering", deliverables: [
             {label: "Web Filtering Policy", type: "p"},
             {label: "Web Filtering Implementation", type: "e"}
           ] },
-          { num: "A.8.24", title: "Use of cryptography", deliverables: [] },
-          { num: "A.8.25", title: "Secure development life cycle", deliverables: [] },
-          { num: "A.8.26", title: "Application security requirements", deliverables: [] },
-          { num: "A.8.27", title: "Secure system architecture and engineering principles", deliverables: [] },
-          { num: "A.8.28", title: "Secure coding", deliverables: [] },
-          { num: "A.8.29", title: "Security testing in development and acceptance", deliverables: [] },
-          { num: "A.8.30", title: "Outsourced development", deliverables: [] },
-          { num: "A.8.31", title: "Separation of development, test and production environments", deliverables: [] },
-          { num: "A.8.32", title: "Change management", deliverables: [] },
-          { num: "A.8.33", title: "Test information", deliverables: [] },
-          { num: "A.8.34", title: "Protection of information systems during audit testing", deliverables: [] }
+          { num: "A.8.24", title: "Use of cryptography", deliverables: [
+            {label: "Cryptography Policy", type: "p"},
+            {label: "Encryption Key Management Procedure", type: "p"},
+            {label: "Sample of Encrypted Data", type: "e"}
+          ] },
+          { num: "A.8.25", title: "Secure development life cycle", deliverables: [
+              {label: "SSLDC Policy and Procedures", type: "p"}
+          ] },
+          { num: "A.8.26", title: "Application security requirements", deliverables: [
+            {label: "Application Security Requirements in BRD", type: "e"},
+            {label: "Application Security Risk Assessment", type: "e"}
+          ] },
+          { num: "A.8.27", title: "Secure system architecture and engineering principles", deliverables: [
+            {label: "SSDLC Policy and Procedures", type: "p"},
+            {label: "Security Engineering Principles Implementation", type: "e"}
+          ] },
+          { num: "A.8.28", title: "Secure coding", deliverables: [
+            {label: "Code Review Records", type: "e"},
+            {label: "SAST and DAST Tools", type: "e"}
+          ] },
+          { num: "A.8.29", title: "Security testing in development and acceptance", deliverables: [
+            {label: "SAST and DAST Tools", type: "e"},
+            {label: "Penetration Testing Report", type: "e"}
+          ] },
+          { num: "A.8.30", title: "Outsourced development", deliverables: [
+            {label: "Intellectual Property Rights Clause in NDAs or Contracts", type: "e"},
+            {label: "Outsourcing Evaluation Form Sample", type: "e"}
+          ] },
+          { num: "A.8.31", title: "Separation of development, test and production environments", deliverables: [
+            {label: "Environment Access Matrix Sample", type: "e"},
+            {label: "Screenshot of Environments", type: "e"},
+            {label: "Observation of Environments", type: "o"}
+          ] },
+          { num: "A.8.32", title: "Change management", deliverables: [
+            {label: "Change Log", type: "e"},
+            {label: "Change Request Form Sample", type: "e"}
+          ] },
+          { num: "A.8.33", title: "Test information", deliverables: [
+            {label: "Test Data Sample", type: "e"},
+            {label: "Test Environment", type: "o"}
+          ] },
+          { num: "A.8.34", title: "Protection of information systems during audit testing", deliverables: [
+            {label: "NDA or Contract with Independent Testers", type: "e"}
+          ] }
         ]
       }
     ];
@@ -599,7 +648,7 @@
       }
     }
 
-    document.getElementById('clause-root').innerHTML = buildTree(data);
+    document.getElementById('clause-root').innerHTML = buildTree(clauseData);
     document.getElementById('annex-root').innerHTML = buildTree(annexData);
   </script>
 </body>
