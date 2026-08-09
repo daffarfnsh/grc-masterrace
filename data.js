@@ -1,4 +1,27 @@
 
+const legendData = [
+  {
+    type: 'p',
+    label: 'Policies or Standalone Documents',
+    description: 'Formal documents that define the required controls, responsibilities, and rules for the organization.'
+  },
+  {
+    type: 'e',
+    label: 'Supporting Evidence',
+    description: 'Records, forms, screenshots, and proof that demonstrate implementation or compliance.'
+  },
+  {
+    type: 'i',
+    label: 'Information',
+    description: 'Reference material and guidance that helps explain context, process, or expected practice.'
+  },
+  {
+    type: 'o',
+    label: 'Observation',
+    description: 'What was directly seen or noted during review, such as a setup, process, or current state.'
+  }
+];
+
 const clauseData = [
       {
         num: "4", title: "Context of the Organization",
@@ -27,7 +50,8 @@ const clauseData = [
           ] },
           { num: "<b>5.2</b>", title: "<b>Policy*</b>", deliverables: [
             {label: "ISMS Policy", type: "p"},
-            {label: "IS Policy", type: "p"}
+            {label: "IS Policy", type: "p"},
+            {label: "Document Hierarchy/Interconnection", type: "e"},
           ] },
           { num: "<b>5.3</b>", title: "<b>Organizational roles, responsibilities and authorities*</b>", deliverables: [
             {label: "CSIRT Structure", type: "p"},
@@ -118,6 +142,7 @@ const clauseData = [
           { num: "<b>9.2</b>", title: "<b>Internal Audit*</b>", deliverables: [
             {label: "Internal Audit Policy/Procedure", type: "p"},
             {label: "Internal Audit Report", type: "p"},
+            {label: "Audit Program", type: "p"},
             {label: "Audit Plan", type: "p"},
             {label: "Internal Audit Summary Findings", type: "i"}
           ] },
@@ -140,406 +165,416 @@ const clauseData = [
       }
     ];
 
-    const annexData = [
-      {
-        num: "A.5", title: "Organizational Controls",
-        subs: [
-          { num: "A.5.1", title: "Policies for information security", deliverables: [
-            {label: "IS Policy", type: "p"},
-            {label: "Socialization of Policies and Procedures", type: "e"}
-          ] },
-          { num: "A.5.2", title: "Information security roles and responsibilities", deliverables: [
-            {label: "CSIRT Structure", type: "p"}
-          ] },
-          { num: "A.5.3", title: "Segregation of duties", deliverables: [
-            {label: "RACI Matrix", type: "p"}
-          ] },
-          { num: "A.5.4", title: "Management responsibilities", deliverables: [
-            {label: "ISMS Commitment Letter (Signed by Director)", type: "p"},
-            {label: "Socialization of Policies and Procedures", type: "e"}
-          ] },
-          { num: "A.5.5", title: "Contact with authorities", deliverables: [
-            {label: "List of Emergency Contacts", type: "p"}
-          ] },
-          { num: "A.5.6", title: "Contact with special interest groups", deliverables: [
-            {label: "List of Affiliated IS Groups", type: "p"}
-          ] },
-          { num: "A.5.7", title: "Threat intelligence", deliverables: [
-            {label: "Threat Intelligence Policy", type: "p"},
-            {label: "Threat Intelligence Tools", type: "e"}
-          ] },
-          { num: "A.5.8", title: "Information security in project management", deliverables: [
-            {label: "Information Security Risks in Project Planning", type: "e"},
-            {label: "BRD (with Information Security Requirements)", type: "e"},
-          ] },
-          { num: "A.5.9", title: "Inventory of information and other associated assets", deliverables: [
-            {label: "Asset Register", type: "e"}
-          ] },
-          { num: "A.5.10", title: "Acceptable use of information and other associated assets", deliverables: [
-            {label: "Acceptable Use Policy", type: "p"},
-            {label: "Employee NDA/Contract Sample", type: "e"}
-          ] },
-          { num: "A.5.11", title: "Return of assets", deliverables: [
-            {label: "Return of Assets Policy", type: "p"},
-            {label: "Asset Clearance Form Sample", type: "e"}
-          ] },
-          { num: "A.5.12", title: "Classification of information", deliverables: [
-            {label: "Information Classification Policy", type: "p"},
-            {label: "Information Classification Scheme", type: "i"}
-          ] },
-          { num: "A.5.13", title: "Labelling of information", deliverables: [
-            {label: "Information Labelling Sample", type: "e"}
-          ] },
-          { num: "A.5.14", title: "Information transfer", deliverables: [
-            {label: "Information Transfer Policy", type: "p"},
-            {label: "Transfer of Asset Documentation", type: "e"},
-            {label: "Secure File Transfer Procedure", type: "e"}
-          ] },
-          { num: "A.5.15", title: "Access control", deliverables: [
-            {label: "Access Control Policy", type: "p"},
-            {label: "User Access Matrix Sample", type: "e"},
-            {label: "Physical Access Matrix Sample", type: "e"}
-          ] },
-          { num: "A.5.16", title: "Identity management", deliverables: [
-            {label: "Identity Management Policy", type: "p"},
-            {label: "Identity and Access Management (IAM) Tools", type: "e"},
-            {label: "Account Provisioning and Deprovisioning Sample", type: "e"}
-          ] },
-          { num: "A.5.17", title: "Authentication information", deliverables: [
-            {label: "Authentication Information Policy", type: "p"},
-            {label: "Password Policy", type: "p"},
-            {label: "Password Complexity Requirements", type: "i"},
-            {label: "Sample of MFA Implementation", type: "e"}
-          ] },
-          { num: "A.5.18", title: "Access rights", deliverables: [
-            {label: "Access Control Policy", type: "p"},
-            {label: "User Access Provisioning and Deprovisioning Sample", type: "e"},
-            {label: "Access Request Form Sample", type: "e"}
-          ] },
-          { num: "A.5.19", title: "Information security in supplier relationships", deliverables: [
-            {label: "Supplier Relationship Policy", type: "p"},
-            {label: "Procurement Procedure", type: "e"},
-            {label: "Supplier NDA Sample", type: "e"}
-          ] },
-          { num: "A.5.20", title: "Addressing information security within supplier agreements", deliverables: [
-            {label: "Information Security Clause in NDAs or Contracts", type: "e"}
-          ] },
-          { num: "A.5.21", title: "Managing information security in the ICT supply chain", deliverables: [
-            {label: "Supplier Relationship Policy", type: "p"},
-            {label: "Procurement Procedure", type: "e"},
-            {label: "Information Security Clause in NDAs or Contracts", type: "e"}
-          ] },
-          { num: "A.5.22", title: "Monitoring, review and change management of supplier services", deliverables: [
-            {label: "Supplier Performance Review Template", type: "e"},
-            {label: "Supplier Evaluation Form Sample", type: "e"}
-          ] },
-          { num: "A.5.23", title: "Information security for use of cloud services", deliverables: [
-            {label: "Cloud Services  Policy", type: "p"},
-            {label: "Cloud Provider NDA or Contract Sample", type: "e"},
-            {label: "Cloud Service Provider Assessment Checklist", type: "e"}
-          ] },
-          { num: "A.5.24", title: "Information security incident management planning and preparation", deliverables: [
-            {label: "Incident Response Plan", type: "p"},
-            {label: "Call Tree & Escalation Plan", type: "p"},
-            {label: "Event Classification Scheme", type: "i"},
-            {label: "Incident Response Team", type: "i"}
-          ] },
-          { num: "A.5.25", title: "Assessment and decision on information security events", deliverables: [
-            {label: "Event Classification Scheme", type: "i"},
-            {label: "Incident Response Team", type: "i"}
-          ] },
-          { num: "A.5.26", title: "Response to information security incidents", deliverables: [
-            {label: "Incident Response Plan", type: "p"},
-            {label: "Call Tree & Escalation Plan", type: "p"}
-          ] },
-          { num: "A.5.27", title: "Learning from information security incidents", deliverables: [
-            {label: "Post-Incident Review Report", type: "e"}
-          ] },
-          { num: "A.5.28", title: "Collection of evidence", deliverables: [
-            {label: "Evidence Collection Policy", type: "p"},
-            {label: "Evidence Logs (Incident)", type: "e"}
-          ] },
-          { num: "A.5.29", title: "Information security during disruption", deliverables: [
-            {label: "Business Continuity Plan", type: "p"},
-            {label: "Business Impact Analysis (BIA)", type: "e"}
-          ] },
-          { num: "A.5.30", title: "ICT readiness for business continuity", deliverables: [
-            {label: "IT Disaster Recovery Plan", type: "p"},
-            {label: "Switchover or Failover Simulation", type: "e"},
-            {label: "RTO and RPO Values", type: "i"}
-          ] },
-          { num: "A.5.31", title: "Legal, statutory, regulatory and contractual requirements", deliverables: [
-            {label: "List of Applicable Laws and Regulations", type: "p"},
-          ] },
-          { num: "A.5.32", title: "Intellectual property rights", deliverables: [
-            {label: "Intellectual Property Rights Policy", type: "p"},
-            {label: "Intellectual Property Clause in NDAs or Contracts", type: "e"}
-          ] },
-          { num: "A.5.33", title: "Protection of records", deliverables: [
-            {label: "Record Management Policy", type: "p"},
-            {label: "Record Disposal Sample", type: "e"},
-            {label: "Retention Schedule or Period", type: "i"}
-          ] },
-          { num: "A.5.34", title: "Privacy and protection of personally identifiable information", deliverables: [
-            {label: "Data Protection and Privacy Policy (PDP)", type: "p"}
-          ] },
-          { num: "A.5.35", title: "Independent review of information security", deliverables: [
-            {label: "Internal Audit Report", type: "e"},
-            {label: "Penetration Testing Report", type: "e"}
-          ] },
-          { num: "A.5.36", title: "Compliance with policies, rules and standards for information security", deliverables: [
-            {label: "Nonconformity Report and Actions", type: "e"},
-          ] },
-          { num: "A.5.37", title: "Documented operating procedures", deliverables: [
-            {label: "IT Operational Policy and Procedure", type: "p"}
-          ] }
-        ]
-      },
-      {
-        num: "A.6", title: "People Controls",
-        subs: [
-          { num: "A.6.1", title: "Screening", deliverables: [
-            {label: "Recruitment Policy and Procedures", type: "p"},
-            {label: "Reference Check Sample", type: "e"}
-          ] },
-          { num: "A.6.2", title: "Terms and conditions of employment", deliverables: [
-            {label: "IS Clause in Employee Contract", type: "e"},
-          ] },
-          { num: "A.6.3", title: "Information security awareness, education and training", deliverables: [
-            {label: "Information Security Awareness Policy", type: "p"},
-            {label: "Awareness Training Records", type: "e"},
-            {label: "Socialization of Policies and Procedures", type: "e"}
-
-          ] },
-          { num: "A.6.4", title: "Disciplinary process", deliverables: [
-            {label: "Documented Noncompliance Clause", type: "p"}
-          ] },
-          { num: "A.6.5", title: "Responsibilities after termination or change of employment", deliverables: [
-            {label: "Termination and Change of Employment Policy", type: "p"},
-            {label: "Employee Resignation Form Sample", type: "e"},
-            {label: "Asset Clearance Form Sample", type: "e"}
-          ] },
-          { num: "A.6.6", title: "Confidentiality or non-disclosure agreements", deliverables: [
-            {label: "NDA Templates", type: "e"},
-          ] },
-          { num: "A.6.7", title: "Remote working", deliverables: [
-            {label: "Remote Working Policy", type: "p"},
-            {label: "VPN or RDP Implementation", type: "e"}
-          ] },
-          { num: "A.6.8", title: "Information security event reporting", deliverables: [
-            {label: "Event Reporting Form Sample", type: "e"},
-            {label: "Incident Response Team", type: "i"},
-          ] }
-        ]
-      },
-      {
-        num: "A.7", title: "Physical Controls",
-        subs: [
-          { num: "A.7.1", title: "Physical security perimeters", deliverables: [
-            {label: "Building Floor Plan", type: "e"},
-            {label: "Defined Security Perimeters", type: "i"}
-          ] },
-          { num: "A.7.2", title: "Physical entry", deliverables: [
-            {label: "Visitor Log Sample", type: "e"},
-            {label: "Access Point Mechanism", type: "o"},
-            {label: "Reception Area", type: "o"}
-          ] },
-          { num: "A.7.3", title: "Securing offices, rooms and facilities", deliverables: [
-            {label: "Defined Secure Areas", type: "i"},
-            {label: "Access Point Mechanism", type: "o"}
-          ] },
-          { num: "A.7.4", title: "Physical security monitoring", deliverables: [
-            {label: "CCTV Implementation", type: "e"},
-            {label: "CCTV Retention Period", type: "i"}
-          ] },
-          { num: "A.7.5", title: "Protecting against physical and environmental threats", deliverables: [
-            {label: "Environmental Threat Risk Assessment", type: "e"},
-            {label: "Emergency Exits", type: "o"}
-          ] },
-          { num: "A.7.6", title: "Working in secure areas", deliverables: [
-            {label: "Secure Awareness in Secure Areas", type: "p"}
-          ] },
-          { num: "A.7.7", title: "Clear desk and clear screen", deliverables: [
-            {label: "Clear Desk and Clear Screen Policy", type: "p"},
-            {label: "Screensaver Timeout Configurations", type: "i"},
-            {label: "Clear Desk and Clear Screen Implementation", type: "o"}
-          ] },
-          { num: "A.7.8", title: "Equipment siting and protection", deliverables: [
-            {label: "DC/DRC Controls", type: "o"}
-          ] },
-          { num: "A.7.9", title: "Security of assets off-premises", deliverables: [
-              {label: "BYOD Policy", type: "p"},
-              {label: "Off-premise Asset Risk Assessment", type: "e"},
-              {label: "Remote Wiping Mechanism", type: "e"}
-          ] },
-          { num: "A.7.10", title: "Storage media", deliverables: [
-              {label: "Media Handling Procedure", type: "p"},
-              {label: "Media Acquisition Sample", type: "e"},
-              {label: "Media Disposal Sample", type: "e"}
-          ] },
-          { num: "A.7.11", title: "Supporting utilities", deliverables: [
-            {label: "Genset/UPS", type: "o"},
-            {label: "DC/DRC Facilities", type: "o"}
-          ] },
-          { num: "A.7.12", title: "Cabling security", deliverables: [
-            {label: "Cable Management Implementation", type: "o"}
-          ] },
-          { num: "A.7.13", title: "Equipment maintenance", deliverables: [
-            {label: "Maintenance Records", type: "e"}
-          ] },
-          { num: "A.7.14", title: "Secure disposal or re-use of equipment", deliverables: [
-            {label: "Asset Disposal Policy", type: "p"},
-            {label: "Asset Disposal Records", type: "e"}
-          ] }
-        ]
-      },
-      {
-        num: "A.8", title: "Technological Controls",
-        subs: [
-          { num: "A.8.1", title: "User endpoint devices", deliverables: [
-            {label: "Endpoint Protection Tools", type: "e"},
-            {label: "User Endpoint Register", type: "e"}
-          ] },
-          { num: "A.8.2", title: "Privileged access rights", deliverables: [
-            {label: "Privileged Access Register", type: "e"},
-            {label: "PAM Tools", type: "i"},
-            {label: "PAM Tools Observation", type: "o"}
-          ] },
-          { num: "A.8.3", title: "Information access restriction", deliverables: [
-            {label: "Access Control Policy", type: "p"},
-            {label: "User Access Matrix Sample", type: "e"},
-            {label: "Physical Access Matrix Sample", type: "e"}
-          ] },
-          { num: "A.8.4", title: "Access to source code", deliverables: [
-            {label: "Git Repository Access List", type: "e"}
-          ] },
-          { num: "A.8.5", title: "Secure authentication", deliverables: [
-            {label: "Authentication Information Policy", type: "p"},
-            {label: "Sample of MFA Implementation", type: "e"},
-            {label: "Password Complexity Requirements", type: "i"}
-          ] },
-          { num: "A.8.6", title: "Capacity management", deliverables: [
-            {label: "Monthly Colocation Report", type: "e"},
-            {label: "Monthly DC/DRC Report", type: "e"},
-            {label: "Cloud Resource Usage Report", type: "e"}
-          ] },
-          { num: "A.8.7", title: "Protection against malware", deliverables: [
-            {label: "Anti-Malware Tools", type: "e"},
-            {label: "Anti-Malware Tools Review", type: "e"},
-            {label: "Malware Awareness Socialization", type: "e"}
-          ] },
-          { num: "A.8.8", title: "Management of technical vulnerabilities", deliverables: [
-            {label: "Vulnerability Management Policy", type: "p"},
-            {label: "Penetration Testing Report", type: "e"}
-          ] },
-          { num: "A.8.9", title: "Configuration management", deliverables: [
-            {label: "Configuration Management Policy", type: "p"},
-            {label: "Configuration Templates or Baselines", type: "p"},
-            {label: "Configuration Checklist Implementation", type: "e"}
-          ] },
-          { num: "A.8.10", title: "Information deletion", deliverables: [
-            {label: "Data Retention and Deletion Policy", type: "p"},
-            {label: "Data Deletion Records", type: "e"}
-          ] },
-          { num: "A.8.11", title: "Data masking", deliverables: [
-            {label: "Data Masking Configuration", type: "e"},
-            {label: "Encryption of PII in Database", type: "e"}
-          ] },
-          { num: "A.8.12", title: "Data leakage prevention", deliverables: [
-            {label: "Data Leakage Prevention (DLP) Policy", type: "p"},  
-            {label: "DLP Tools", type: "e"},
-            {label: "Email Filtering", type: "e"},
-            {label: "Removable Media (USB) Restrictions", type: "e"}
-          ] },
-          { num: "A.8.13", title: "Information backup", deliverables: [
-            {label: "Backup Policy", type: "p"},
-            {label: "Backup Restoration Tests", type: "e"},
-            {label: "Backup Schedule", type: "i"}
-          ] },
-          { num: "A.8.14", title: "Redundancy of information processing facilities", deliverables: [
-            {label: "Switchover or Failover Simulation", type: "e"},
-            {label: "RTO and RPO Values", type: "i"}
-          ] },
-          { num: "A.8.15", title: "Logging", deliverables: [
-            {label: "Logging Policy", type: "p"},
-            {label: "Sample of Log Records", type: "e"}
-          ] },
-          { num: "A.8.16", title: "Monitoring activities", deliverables: [
-            {label: "SIEM/Monitoring Tools", type: "e"}
-          ] },
-          { num: "A.8.17", title: "Clock synchronisation", deliverables: [
-            {label: "NTP Configuration", type: "e"},
-            {label: "Observation of Systems", type: "o"}
-          ] },
-          { num: "A.8.18", title: "Use of privileged utility programs", deliverables: [
-            {label: "Privileged Access Register", type: "e"},
-            {label: "PAM Tools", type: "i"},
-            {label: "PAM Tools Observation", type: "o"}
-          ] },
-          { num: "A.8.19", title: "Installation of software on operational systems", deliverables: [
-            {label: "Software Whitelist and Blacklist", type: "e"},
-            {label: "Software Installation Request Form Sample", type: "e"}
-          ] },
-          { num: "A.8.20", title: "Networks security", deliverables: [
-            {label: "Networkin Controls Implementation", type: "e"},
-            {label: "Network Topology Diagram", type: "e"}
-          ] },
-          { num: "A.8.21", title: "Security of network services", deliverables: [
-            {label: "Hardening Standards for Network Devices", type: "p"},
-            {label: "Network Device Hardening Sample", type: "e"}
-          ] },
-          { num: "A.8.22", title: "Segregation of networks", deliverables: [
-            {label: "Network Segregation Implementation", type: "e"},
-            {label: "Network Topology Diagram", type: "e"}
-          ] },
-          { num: "A.8.23", title: "Web filtering", deliverables: [
-            {label: "Web Filtering Policy", type: "p"},
-            {label: "Web Filtering Implementation", type: "e"}
-          ] },
-          { num: "A.8.24", title: "Use of cryptography", deliverables: [
-            {label: "Cryptography Policy", type: "p"},
-            {label: "Encryption Key Management Procedure", type: "p"},
-            {label: "Sample of Encrypted Data", type: "e"}
-          ] },
-          { num: "A.8.25", title: "Secure development life cycle", deliverables: [
-              {label: "SSLDC Policy and Procedures", type: "p"}
-          ] },
-          { num: "A.8.26", title: "Application security requirements", deliverables: [
-            {label: "Application Security Requirements in BRD", type: "e"},
-            {label: "Application Security Risk Assessment", type: "e"}
-          ] },
-          { num: "A.8.27", title: "Secure system architecture and engineering principles", deliverables: [
-            {label: "SSDLC Policy and Procedures", type: "p"},
-            {label: "Security Engineering Principles Implementation", type: "e"}
-          ] },
-          { num: "A.8.28", title: "Secure coding", deliverables: [
-            {label: "Code Review Records", type: "e"},
-            {label: "SAST and DAST Tools", type: "e"}
-          ] },
-          { num: "A.8.29", title: "Security testing in development and acceptance", deliverables: [
-            {label: "SAST and DAST Tools", type: "e"},
-            {label: "Penetration Testing Report", type: "e"}
-          ] },
-          { num: "A.8.30", title: "Outsourced development", deliverables: [
-            {label: "Intellectual Property Rights Clause in NDAs or Contracts", type: "e"},
-            {label: "Outsourcing Evaluation Form Sample", type: "e"}
-          ] },
-          { num: "A.8.31", title: "Separation of development, test and production environments", deliverables: [
-            {label: "Environment Access Matrix Sample", type: "e"},
-            {label: "Screenshot of Environments", type: "e"},
-            {label: "Observation of Environments", type: "o"}
-          ] },
-          { num: "A.8.32", title: "Change management", deliverables: [
-            {label: "Change Log", type: "e"},
-            {label: "Change Request Form Sample", type: "e"}
-          ] },
-          { num: "A.8.33", title: "Test information", deliverables: [
-            {label: "Test Data Sample", type: "e"},
-            {label: "Test Environment", type: "o"}
-          ] },
-          { num: "A.8.34", title: "Protection of information systems during audit testing", deliverables: [
-            {label: "NDA or Contract with Independent Testers", type: "e"}
-          ] }
-        ]
-      }
-    ];
+const annexData = [
+  {
+    num: "A.5", title: "Organizational Controls",
+    subs: [
+      { num: "A.5.1", title: "Policies for information security", deliverables: [
+        {label: "IS Policy", type: "p"},
+        {label: "Socialization of Policies and Procedures", type: "e"}
+      ] },
+      { num: "A.5.2", title: "Information security roles and responsibilities", deliverables: [
+        {label: "CSIRT Structure", type: "p"}
+      ] },
+      { num: "A.5.3", title: "Segregation of duties", deliverables: [
+        {label: "RACI Matrix", type: "p"}
+      ] },
+      { num: "A.5.4", title: "Management responsibilities", deliverables: [
+        {label: "ISMS Commitment Letter (Signed by Director)", type: "p"},
+        {label: "Socialization of Policies and Procedures", type: "e"}
+      ] },
+      { num: "A.5.5", title: "Contact with authorities", deliverables: [
+        {label: "List of Emergency Contacts", type: "p"}
+      ] },
+      { num: "A.5.6", title: "Contact with special interest groups", deliverables: [
+        {label: "List of Affiliated IS Groups", type: "p"}
+      ] },
+      { num: "A.5.7", title: "Threat intelligence", deliverables: [
+        {label: "Threat Intelligence Policy", type: "p"},
+        {label: "Threat Intelligence Tools", type: "e"},
+        {label: "Threat Patching or Escalation Process", type: "i"}
+      ] },
+      { num: "A.5.8", title: "Information security in project management", deliverables: [
+        {label: "Information Security Risks in Project Planning", type: "e"},
+        {label: "BRD (with Information Security Requirements)", type: "e"},
+      ] },
+      { num: "A.5.9", title: "Inventory of information and other associated assets", deliverables: [
+        {label: "Asset Register", type: "e"}
+      ] },
+      { num: "A.5.10", title: "Acceptable use of information and other associated assets", deliverables: [
+        {label: "Acceptable Use Policy", type: "p"},
+        {label: "Employee NDA/Contract Sample", type: "e"}
+      ] },
+      { num: "A.5.11", title: "Return of assets", deliverables: [
+        {label: "Return of Assets Policy", type: "p"},
+        {label: "Asset Clearance Form Sample", type: "e"}
+      ] },
+      { num: "A.5.12", title: "Classification of information", deliverables: [
+        {label: "Information Classification Policy", type: "p"},
+        {label: "Information Classification Scheme", type: "i"}
+      ] },
+      { num: "A.5.13", title: "Labelling of information", deliverables: [
+        {label: "Information Labelling Sample", type: "e"}
+      ] },
+      { num: "A.5.14", title: "Information transfer", deliverables: [
+        {label: "Information Transfer Policy", type: "p"}
+      ] },
+      { num: "A.5.15", title: "Access control", deliverables: [
+        {label: "Access Control Policy", type: "p"},
+        {label: "User Access Matrix Sample", type: "e"},
+        {label: "Physical Access Matrix Sample", type: "e"}
+      ] },
+      { num: "A.5.16", title: "Identity management", deliverables: [
+        {label: "Identity Management Policy", type: "p"},
+        {label: "Identity and Access Management (IAM) Tools", type: "e"},
+        {label: "Account Provisioning and Deprovisioning Sample", type: "e"}
+      ] },
+      { num: "A.5.17", title: "Authentication information", deliverables: [
+        {label: "Authentication Information Policy", type: "p"},
+        {label: "Password Policy", type: "p"},
+        {label: "Password Complexity Requirements", type: "i"},
+        {label: "Sample of MFA Implementation", type: "e"}
+      ] },
+      { num: "A.5.18", title: "Access rights", deliverables: [
+        {label: "Access Control Policy", type: "p"},
+        {label: "User Access Provisioning and Deprovisioning Sample", type: "e"},
+        {label: "Access Request Form Sample", type: "e"}
+      ] },
+      { num: "A.5.19", title: "Information security in supplier relationships", deliverables: [
+        {label: "Supplier Relationship Policy", type: "p"},
+        {label: "Procurement Procedure", type: "e"},
+        {label: "Supplier NDA Sample", type: "e"},
+        {label: "Evidence of Due Diligence", type: "e"}
+      ] },
+      { num: "A.5.20", title: "Addressing information security within supplier agreements", deliverables: [
+        {label: "Information Security Clause in NDAs or Contracts", type: "e"}
+      ] },
+      { num: "A.5.21", title: "Managing information security in the ICT supply chain", deliverables: [
+        {label: "Supplier Relationship Policy", type: "p"},
+        {label: "Procurement Procedure", type: "e"},
+        {label: "Information Security Clause in NDAs or Contracts", type: "e"},
+        {label: "Evidence of Due Diligence", type: "e"}
+      ] },
+      { num: "A.5.22", title: "Monitoring, review and change management of supplier services", deliverables: [
+        {label: "Supplier Performance Review Template", type: "e"},
+        {label: "Supplier Evaluation Form Sample", type: "e"}
+      ] },
+      { num: "A.5.23", title: "Information security for use of cloud services", deliverables: [
+        {label: "Cloud Services  Policy", type: "p"},
+        {label: "Cloud Provider NDA or Contract Sample", type: "e"},
+        {label: "Cloud Service Provider Assessment Checklist", type: "e"}
+      ] },
+      { num: "A.5.24", title: "Information security incident management planning and preparation", deliverables: [
+        {label: "Incident Response Plan", type: "p"},
+        {label: "Call Tree & Escalation Plan", type: "p"},
+        {label: "Event Classification Scheme", type: "i"},
+        {label: "Incident Response Team", type: "i"}
+      ] },
+      { num: "A.5.25", title: "Assessment and decision on information security events", deliverables: [
+        {label: "Event Classification Scheme", type: "i"},
+        {label: "Incident Response Team", type: "i"}
+      ] },
+      { num: "A.5.26", title: "Response to information security incidents", deliverables: [
+        {label: "Incident Response Plan", type: "p"},
+        {label: "Call Tree & Escalation Plan", type: "p"}
+      ] },
+      { num: "A.5.27", title: "Learning from information security incidents", deliverables: [
+        {label: "Post-Incident Review Report", type: "e"}
+      ] },
+      { num: "A.5.28", title: "Collection of evidence", deliverables: [
+        {label: "Evidence Collection Policy", type: "p"},
+        {label: "Evidence Logs (Incident)", type: "e"}
+      ] },
+      { num: "A.5.29", title: "Information security during disruption", deliverables: [
+        {label: "Business Continuity Plan", type: "p"},
+        {label: "Business Impact Analysis (BIA)", type: "e"}
+      ] },
+      { num: "A.5.30", title: "ICT readiness for business continuity", deliverables: [
+        {label: "IT Disaster Recovery Plan", type: "p"},
+        {label: "Switchover or Failover Simulation", type: "e"},
+        {label: "RTO and RPO Values", type: "i"}
+      ] },
+      { num: "A.5.31", title: "Legal, statutory, regulatory and contractual requirements", deliverables: [
+        {label: "List of Applicable Laws and Regulations", type: "p"},
+        {label: "Compliance Monitoring and Updating Process", type: "i"}
+      ] },
+      { num: "A.5.32", title: "Intellectual property rights", deliverables: [
+        {label: "Intellectual Property Rights Policy", type: "p"},
+        {label: "Intellectual Property Clause in NDAs or Contracts", type: "e"}
+      ] },
+      { num: "A.5.33", title: "Protection of records", deliverables: [
+        {label: "Record Management Policy", type: "p"},
+        {label: "Record Disposal Sample", type: "e"},
+        {label: "Retention Schedule or Period", type: "i"}
+      ] },
+      { num: "A.5.34", title: "Privacy and protection of personally identifiable information", deliverables: [
+        {label: "Data Protection and Privacy Policy (PDP)", type: "p"}
+      ] },
+      { num: "A.5.35", title: "Independent review of information security", deliverables: [
+        {label: "Internal Audit Report", type: "e"},
+        {label: "Penetration Testing Report", type: "e"}
+      ] },
+      { num: "A.5.36", title: "Compliance with policies, rules and standards for information security", deliverables: [
+        {label: "Nonconformity Report and Actions", type: "e"},
+      ] },
+      { num: "A.5.37", title: "Documented operating procedures", deliverables: [
+        {label: "IT Operational Policy and Procedure", type: "p"}
+      ] }
+    ]
+  },
+  {
+    num: "A.6", title: "People Controls",
+    subs: [
+      { num: "A.6.1", title: "Screening", deliverables: [
+        {label: "Recruitment Policy and Procedures", type: "p"},
+        {label: "Reference Check Sample", type: "e"},
+        {label: "Screening Process", type: "i"}
+      ] },
+      { num: "A.6.2", title: "Terms and conditions of employment", deliverables: [
+        {label: "IS Clause in Employee Contract", type: "e"},
+      ] },
+      { num: "A.6.3", title: "Information security awareness, education and training", deliverables: [
+        {label: "Information Security Awareness Policy", type: "p"},
+        {label: "Awareness Training Records", type: "e"},
+        {label: "Training Scores", type: "e"},
+        {label: "Socialization of Policies and Procedures", type: "e"}
+      ] },
+      { num: "A.6.4", title: "Disciplinary process", deliverables: [
+        {label: "Documented Noncompliance Clause", type: "p"}
+      ] },
+      { num: "A.6.5", title: "Responsibilities after termination or change of employment", deliverables: [
+        {label: "Termination and Change of Employment Policy", type: "p"},
+        {label: "Employee Resignation Form Sample", type: "e"},
+        {label: "Asset Clearance Form Sample", type: "e"},
+        {label: "Sample of Deprovisioned User", type: "o"}
+      ] },
+      { num: "A.6.6", title: "Confidentiality or non-disclosure agreements", deliverables: [
+        {label: "NDA Templates", type: "e"},
+      ] },
+      { num: "A.6.7", title: "Remote working", deliverables: [
+        {label: "Remote Working Policy", type: "p"},
+        {label: "VPN or RDP Implementation", type: "e"}
+      ] },
+      { num: "A.6.8", title: "Information security event reporting", deliverables: [
+        {label: "Event Reporting Form Sample", type: "e"},
+        {label: "Incident Response Team", type: "i"},
+      ] }
+    ]
+  },
+  {
+    num: "A.7", title: "Physical Controls",
+    subs: [
+      { num: "A.7.1", title: "Physical security perimeters", deliverables: [
+        {label: "Building Floor Plan", type: "e"},
+        {label: "Defined Security Perimeters", type: "i"}
+      ] },
+      { num: "A.7.2", title: "Physical entry", deliverables: [
+        {label: "Visitor Log Sample", type: "e"},
+        {label: "Access Point Mechanism", type: "o"},
+        {label: "Reception Area", type: "o"}
+      ] },
+      { num: "A.7.3", title: "Securing offices, rooms and facilities", deliverables: [
+        {label: "Defined Secure Areas", type: "i"},
+        {label: "Access Point Mechanism", type: "o"}
+      ] },
+      { num: "A.7.4", title: "Physical security monitoring", deliverables: [
+        {label: "CCTV Implementation", type: "e"},
+        {label: "CCTV Retention Period", type: "i"}
+      ] },
+      { num: "A.7.5", title: "Protecting against physical and environmental threats", deliverables: [
+        {label: "Environmental Threat Risk Assessment", type: "e"},
+        {label: "Emergency Exits", type: "o"}
+      ] },
+      { num: "A.7.6", title: "Working in secure areas", deliverables: [
+        {label: "Secure Awareness in Secure Areas", type: "p"}
+      ] },
+      { num: "A.7.7", title: "Clear desk and clear screen", deliverables: [
+        {label: "Clear Desk and Clear Screen Policy", type: "p"},
+        {label: "Screensaver Timeout Configurations", type: "i"},
+        {label: "Clear Desk and Clear Screen Implementation", type: "o"}
+      ] },
+      { num: "A.7.8", title: "Equipment siting and protection", deliverables: [
+        {label: "DC/DRC Controls", type: "o"}
+      ] },
+      { num: "A.7.9", title: "Security of assets off-premises", deliverables: [
+        {label: "BYOD Policy", type: "p"},
+        {label: "Off-premise Asset Risk Assessment", type: "e"},
+        {label: "Remote Wiping Mechanism", type: "e"}
+      ] },
+      { num: "A.7.10", title: "Storage media", deliverables: [
+        {label: "Media Handling Procedure", type: "p"},
+        {label: "Media Acquisition Sample", type: "e"},
+        {label: "Media Disposal Sample", type: "e"}
+      ] },
+      { num: "A.7.11", title: "Supporting utilities", deliverables: [
+        {label: "Genset/UPS", type: "o"},
+        {label: "DC/DRC Facilities", type: "o"}
+      ] },
+      { num: "A.7.12", title: "Cabling security", deliverables: [
+        {label: "Cable Management Implementation", type: "o"}
+      ] },
+      { num: "A.7.13", title: "Equipment maintenance", deliverables: [
+        {label: "Maintenance Records", type: "e"}
+      ] },
+      { num: "A.7.14", title: "Secure disposal or re-use of equipment", deliverables: [
+        {label: "Asset Disposal Policy", type: "p"},
+        {label: "Asset Disposal Records", type: "e"}
+      ] }
+    ]
+  },
+  {
+    num: "A.8", title: "Technological Controls",
+    subs: [
+      { num: "A.8.1", title: "User endpoint devices", deliverables: [
+        {label: "Endpoint Protection Tools", type: "e"},
+        {label: "User Endpoint Register", type: "e"}
+      ] },
+      { num: "A.8.2", title: "Privileged access rights", deliverables: [
+        {label: "Privileged Access Register", type: "e"},
+        {label: "PAM Tools", type: "i"},
+        {label: "PAM Tools Observation", type: "o"}
+      ] },
+      { num: "A.8.3", title: "Information access restriction", deliverables: [
+        {label: "Access Control Policy", type: "p"},
+        {label: "User Access Matrix Sample", type: "e"},
+        {label: "Physical Access Matrix Sample", type: "e"}
+      ] },
+      { num: "A.8.4", title: "Access to source code", deliverables: [
+        {label: "Git Repository Access List", type: "e"}
+      ] },
+      { num: "A.8.5", title: "Secure authentication", deliverables: [
+        {label: "Authentication Information Policy", type: "p"},
+        {label: "Sample of MFA Implementation", type: "e"},
+        {label: "Password Complexity Requirements", type: "i"}
+      ] },
+      { num: "A.8.6", title: "Capacity management", deliverables: [
+        {label: "Monthly Colocation Report", type: "e"},
+        {label: "Monthly DC/DRC Report", type: "e"},
+        {label: "Cloud Resource Usage Report", type: "e"}
+      ] },
+      { num: "A.8.7", title: "Protection against malware", deliverables: [
+        {label: "Anti-Malware Tools", type: "e"},
+        {label: "Anti-Malware Tools Review", type: "e"},
+        {label: "Malware Awareness Socialization", type: "e"}
+      ] },
+      { num: "A.8.8", title: "Management of technical vulnerabilities", deliverables: [
+        {label: "Vulnerability Management Policy", type: "p"},
+        {label: "Penetration Testing Report", type: "e"}
+      ] },
+      { num: "A.8.9", title: "Configuration management", deliverables: [
+        {label: "Configuration Management Policy", type: "p"},
+        {label: "Configuration Templates or Baselines", type: "p"},
+        {label: "Configuration Checklist Implementation", type: "e"}
+      ] },
+      { num: "A.8.10", title: "Information deletion", deliverables: [
+        {label: "Data Retention and Deletion Policy", type: "p"},
+        {label: "Data Deletion Records", type: "e"}
+      ] },
+      { num: "A.8.11", title: "Data masking", deliverables: [
+        {label: "Data Masking Configuration", type: "e"},
+        {label: "Encryption of PII in Database", type: "e"}
+      ] },
+      { num: "A.8.12", title: "Data leakage prevention", deliverables: [
+        {label: "Data Leakage Prevention (DLP) Policy", type: "p"},  
+        {label: "DLP Tools", type: "e"},
+        {label: "Email Filtering", type: "e"},
+        {label: "Removable Media (USB) Restrictions", type: "e"}
+      ] },
+      { num: "A.8.13", title: "Information backup", deliverables: [
+        {label: "Backup Policy", type: "p"},
+        {label: "Backup Restoration Tests", type: "e"},
+        {label: "Backup Tools, Retention, Storage, etc.", type: "i"},
+      ] },
+      { num: "A.8.14", title: "Redundancy of information processing facilities", deliverables: [
+        {label: "Switchover or Failover Simulation", type: "e"},
+        {label: "RTO and RPO Values", type: "i"}
+      ] },
+      { num: "A.8.15", title: "Logging", deliverables: [
+        {label: "Logging Policy", type: "p"},
+        {label: "Sample of Log Records", type: "e"}
+      ] },
+      { num: "A.8.16", title: "Monitoring activities", deliverables: [
+        {label: "SIEM/Monitoring Tools", type: "e"},
+        {label: "SOC Model (if any)", type: "i"}
+      ] },
+      { num: "A.8.17", title: "Clock synchronisation", deliverables: [
+        {label: "NTP Configuration", type: "e"},
+        {label: "Observation of Systems", type: "o"}
+      ] },
+      { num: "A.8.18", title: "Use of privileged utility programs", deliverables: [
+        {label: "Privileged Access Register", type: "e"},
+        {label: "PAM Tools", type: "i"},
+        {label: "PAM Tools Observation", type: "o"}
+      ] },
+      { num: "A.8.19", title: "Installation of software on operational systems", deliverables: [
+        {label: "Software Whitelist and Blacklist", type: "e"},
+        {label: "Software Installation Request Form Sample", type: "e"},
+        {label: "Sample of Limited Installation Capabilities", type: "o"}
+      ] },
+      { num: "A.8.20", title: "Networks security", deliverables: [
+        {label: "Networking Controls Implementation", type: "e"},
+        {label: "Network Topology Diagram", type: "e"}
+      ] },
+      { num: "A.8.21", title: "Security of network services", deliverables: [
+        {label: "Hardening Standards for Network Devices", type: "p"},
+        {label: "Network Device Hardening Sample", type: "e"}
+      ] },
+      { num: "A.8.22", title: "Segregation of networks", deliverables: [
+        {label: "Network Segregation Implementation", type: "e"},
+        {label: "Network Topology Diagram", type: "e"}
+      ] },
+      { num: "A.8.23", title: "Web filtering", deliverables: [
+        {label: "Web Filtering Policy", type: "p"},
+        {label: "Web Filtering Implementation", type: "e"},
+        {label: "Filtered Contents", type: "i"}
+      ] },
+      { num: "A.8.24", title: "Use of cryptography", deliverables: [
+        {label: "Cryptography Policy", type: "p"},
+        {label: "Encryption Key Management Procedure", type: "p"},
+        {label: "Sample of Encrypted Data", type: "e"}
+      ] },
+      { num: "A.8.25", title: "Secure development life cycle", deliverables: [
+        {label: "SSLDC Policy and Procedures", type: "p"},
+        {label: "General SSDLC Process", type: "i"}
+      ] },
+      { num: "A.8.26", title: "Application security requirements", deliverables: [
+        {label: "BRD and/or FSD", type: "e"}
+      ] },
+      { num: "A.8.27", title: "Secure system architecture and engineering principles", deliverables: [
+        {label: "SSDLC Policy and Procedures", type: "p"},
+        {label: "Security Engineering Principles Implementation", type: "e"}
+      ] },
+      { num: "A.8.28", title: "Secure coding", deliverables: [
+        {label: "Code Review Records", type: "e"},
+        {label: "SAST and DAST Tools", type: "e"}
+      ] },
+      { num: "A.8.29", title: "Security testing in development and acceptance", deliverables: [
+        {label: "SAST and DAST Tools", type: "e"},
+        {label: "SIT and/or UAT", type: "e"},
+        {label: "Penetration Testing Report", type: "e"}
+      ] },
+      { num: "A.8.30", title: "Outsourced development", deliverables: [
+        {label: "Intellectual Property Rights Clause in NDAs or Contracts", type: "e"},
+        {label: "Outsourcing Evaluation Form Sample", type: "e"}
+      ] },
+      { num: "A.8.31", title: "Separation of development, test and production environments", deliverables: [
+        {label: "Environment Access Matrix Sample", type: "e"},
+        {label: "Screenshot of Environments", type: "e"},
+        {label: "Observation of Environments", type: "o"}
+      ] },
+      { num: "A.8.32", title: "Change management", deliverables: [
+        {label: "RFC", type: "e"},
+        {label: "CAB", type: "e"},
+        {label: "Change Management Process", type: "i"},
+      ] },
+      { num: "A.8.33", title: "Test information", deliverables: [
+        {label: "Test Data Sample", type: "e"},
+        {label: "Use of Dummy Data", type: "e"},
+        {label: "Test Environment", type: "o"}
+      ] },
+      { num: "A.8.34", title: "Protection of information systems during audit testing", deliverables: [
+        {label: "NDA or Contract with Independent Testers", type: "e"}
+      ] }
+    ]
+  }
+];
