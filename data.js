@@ -8,17 +8,17 @@ const legendData = [
   {
     type: 'e',
     label: 'Supporting Evidence',
-    description: 'Records, forms, screenshots, and proof that demonstrate implementation or compliance.'
+    description: 'Records, forms, screenshots, and supporting evidence that demonstrate implementation or compliance.'
   },
   {
     type: 'i',
     label: 'Information',
-    description: 'Reference material and guidance that helps explain context, process, or expected practice.'
+    description: 'Additional information regarding the clause or control that may be asked by the auditor during the audit.'
   },
   {
     type: 'o',
     label: 'Observation',
-    description: 'What was directly seen or noted during review, such as a setup, process, or current state.'
+    description: 'Observation of the current state or implementation of controls, commonly in tools and physical controls.'
   }
 ];
 
@@ -111,7 +111,7 @@ const clauseData = [
                 {label: "Document Templates", type: "p"}
               ] },
               { num: "<b>7.5.3</b>", title: "<b>Control of documented information</b>", deliverables: [
-                {label: "Documen Version Control Sample", type: "e"},
+                {label: "Document Version Control Sample", type: "e"},
               ] }
             ]
           }

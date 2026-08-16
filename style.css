@@ -1,9 +1,18 @@
+:root {
+  --page-bg: #1a1a1a;
+  --panel-text: #ececec;
+  --muted-text: #888888;
+  --subtle-text: #555555;
+  --line-soft: #333333;
+  --line-strong: #444444;
+}
+
 /* ── Reset & Base ─────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  background-color: #1a1a1a;
-  color: #ececec;
+  background-color: var(--page-bg);
+  color: var(--panel-text);
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
   font-size: 15px;
   line-height: 1.6;
@@ -15,6 +24,90 @@ body {
 .container {
   max-width: 860px;
   margin: 0 auto;
+}
+
+/* ── Search ───────────────────────────────────────── */
+.search-panel {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: min(100%, 22rem);
+  padding: 0.35rem 0 0.5rem;
+  color: var(--muted-text);
+  transition: color 0.2s ease;
+}
+
+.search-bar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--line-soft);
+  opacity: 0;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.search-bar:focus-within {
+  color: var(--panel-text);
+}
+
+.search-bar:focus-within::after {
+  opacity: 1;
+  transform: scaleX(1);
+  background: var(--muted-text);
+}
+
+.search-icon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  color: inherit;
+}
+
+.search-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--panel-text);
+  font: inherit;
+  line-height: 1.5;
+  padding: 0;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.search-input::placeholder {
+  color: var(--subtle-text);
+}
+
+.search-input::-webkit-search-decoration,
+.search-input::-webkit-search-cancel-button,
+.search-input::-webkit-search-results-button,
+.search-input::-webkit-search-results-decoration {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .search-panel {
+    margin-bottom: 1.25rem;
+  }
+
+  .search-bar {
+    width: 100%;
+  }
 }
 
 /* ── Root Label ───────────────────────────────────── */

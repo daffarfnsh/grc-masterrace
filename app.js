@@ -1,3 +1,66 @@
+function stripHtml(value = '') {
+  return String(value).replace(/<[^>]*>/g, '');
+}
+
+function normalizeSearchValue(value = '') {
+  return stripHtml(value).toLowerCase().trim();
+}
+
+function matchesSearchText(node, query) {
+  if (!query) return true;
+
+  const haystack = [
+    node.num,
+    stripHtml(node.title),
+    ...(node.deliverables || []).map(deliverable => deliverable.label)
+  ].join(' ');
+
+  return normalizeSearchValue(haystack).includes(query);
+}
+
+function filterTree(data, query) {
+  const normalizedQuery = normalizeSearchValue(query);
+
+  if (!normalizedQuery) {
+    return data;
+  }
+
+  return data
+    .map(node => {
+      const children = node.subs || node.subsubs || [];
+      const filteredChildren = children
+        .map(child => filterTree([child], normalizedQuery)[0])
+        .filter(Boolean);
+
+      const selfMatches = matchesSearchText(node, normalizedQuery);
+
+      if (selfMatches) {
+        const filteredNode = { ...node };
+        if (node.subs) {
+          filteredNode.subs = filteredChildren.length ? filteredChildren : node.subs;
+        }
+        if (node.subsubs) {
+          filteredNode.subsubs = filteredChildren.length ? filteredChildren : node.subsubs;
+        }
+        return filteredNode;
+      }
+
+      if (filteredChildren.length) {
+        const filteredNode = { ...node };
+        if (node.subs) {
+          filteredNode.subs = filteredChildren;
+        }
+        if (node.subsubs) {
+          filteredNode.subsubs = filteredChildren;
+        }
+        return filteredNode;
+      }
+
+      return null;
+    })
+    .filter(Boolean);
+}
+
 function renderLegend() {
   const legendRoot = document.getElementById('legend-root');
   if (!legendRoot) return;
@@ -95,6 +158,17 @@ function toggleSub(deliverablesId, childBodyId, row) {
   }
 }
 
+function renderTree() {
+  const searchInput = document.getElementById('site-search');
+  const query = searchInput ? searchInput.value : '';
+
+  document.getElementById('clause-root').innerHTML = buildTree(filterTree(clauseData, query));
+  document.getElementById('annex-root').innerHTML = buildTree(filterTree(annexData, query));
+}
+
 renderLegend();
-document.getElementById('clause-root').innerHTML = buildTree(clauseData);
-document.getElementById('annex-root').innerHTML = buildTree(annexData);
+const searchInput = document.getElementById('site-search');
+if (searchInput) {
+  searchInput.addEventListener('input', renderTree);
+}
+renderTree();
