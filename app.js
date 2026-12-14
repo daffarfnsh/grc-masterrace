@@ -96,7 +96,7 @@ function buildClauseNode(clause) {
   const clauseBodyId = `cb-${clause.num}`;
   return `
     <div class="clause-block">
-      <div class="clause-row" onclick="toggleClause('${clauseBodyId}', this)">
+      <div class="clause-row" data-body-id="${clauseBodyId}">
         <i class="clause-arrow">▶</i>
         <span class="clause-label">${clause.num} · ${clause.title}</span>
       </div>
@@ -118,7 +118,7 @@ function buildSubNode(sub, isLast) {
   return `
     <div class="sub-block${isLast ? ' last' : ''}">
       <div class="sub-row-wrap">
-        <div class="sub-row" onclick="toggleSub('${subId}', '${childBodyId}', this)">
+        <div class="sub-row" data-deliverables-id="${subId}" data-child-body-id="${childBodyId}">
           <i class="sub-arrow">▶</i>
           <span class="sub-num">${sub.num}</span>
           <span class="sub-label">${sub.title}</span>
@@ -166,7 +166,25 @@ function renderTree() {
   document.getElementById('annex-root').innerHTML = buildTree(filterTree(annexData, query));
 }
 
+// Single delegated listener handles all clause/sub toggling, for any
+// tree content rendered now or after future re-renders.
+function setupTreeInteractions() {
+  document.addEventListener('click', (event) => {
+    const clauseRow = event.target.closest('.clause-row');
+    if (clauseRow) {
+      toggleClause(clauseRow.dataset.bodyId, clauseRow);
+      return;
+    }
+
+    const subRow = event.target.closest('.sub-row');
+    if (subRow) {
+      toggleSub(subRow.dataset.deliverablesId, subRow.dataset.childBodyId, subRow);
+    }
+  });
+}
+
 renderLegend();
+setupTreeInteractions();
 const searchInput = document.getElementById('site-search');
 if (searchInput) {
   searchInput.addEventListener('input', renderTree);
