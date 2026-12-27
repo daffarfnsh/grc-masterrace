@@ -153,7 +153,9 @@ function toggleSub(deliverablesId, childBodyId, row) {
   const label = row.querySelector('.sub-label');
   const isOpen = deliverables.classList.toggle('open');
   arrow.classList.toggle('open', isOpen);
-  label.classList.toggle('open', isOpen);
+  if (label) {
+    label.classList.toggle('open', isOpen);
+  }
   if (childBody) {
     childBody.classList.toggle('open', isOpen);
   }

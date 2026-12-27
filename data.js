@@ -584,67 +584,160 @@ const nistCsfGovernData = [
     num: "GV.OC",
     title: "Organizational Context",
     subs: [
-      { num: "GV.OC-01", deliverables: [] },
-      { num: "GV.OC-02", deliverables: [] },
-      { num: "GV.OC-03", deliverables: [] },
-      { num: "GV.OC-04", deliverables: [] },
-      { num: "GV.OC-05", deliverables: [] }
+      { num: "GV.OC-01", deliverables: [
+        {label: "Cybersecurity Strategy or Charter", type: "p"},
+        {label: "Organizational Mission and Objectives", type: "i"}
+      ] },
+      { num: "GV.OC-02", deliverables: [
+        {label: "Stakeholder Requirements Review Records", type: "e"},
+        {label: "Stakeholder Register", type: "i"}
+      ] },
+      { num: "GV.OC-03", deliverables: [
+        {label: "Compliance Assessment Records", type: "e"},
+        {label: "Applicable Legal and Contractual Requirements Register", type: "i"}
+      ] },
+      { num: "GV.OC-04", deliverables: [
+        {label: "Business Impact Analysis", type: "p"},
+        {label: "Critical Services and Objectives List", type: "i"}
+      ] },
+      { num: "GV.OC-05", deliverables: [
+        {label: "Dependency Review Records", type: "e"},
+        {label: "Key Dependencies and External Services Register", type: "i"}
+      ] }
     ]
   },
   {
     num: "GV.RM",
     title: "Risk Management Strategy",
     subs: [
-      { num: "GV.RM-01", deliverables: [] },
-      { num: "GV.RM-02", deliverables: [] },
-      { num: "GV.RM-03", deliverables: [] },
-      { num: "GV.RM-04", deliverables: [] },
-      { num: "GV.RM-05", deliverables: [] },
-      { num: "GV.RM-06", deliverables: [] },
-      { num: "GV.RM-07", deliverables: [] }
+      { num: "GV.RM-01", deliverables: [
+        {label: "Cybersecurity Risk Management Objectives", type: "p"},
+        {label: "Approved Risk Objectives", type: "e"}
+      ] },
+      { num: "GV.RM-02", deliverables: [
+        {label: "Risk Appetite and Tolerance Statement", type: "p"},
+        {label: "Risk Appetite Review Records", type: "e"}
+      ] },
+      { num: "GV.RM-03", deliverables: [
+        {label: "Enterprise Risk Register", type: "e"},
+        {label: "Integrated Risk Reporting", type: "i"}
+      ] },
+      { num: "GV.RM-04", deliverables: [
+        {label: "Risk Response Criteria", type: "p"},
+        {label: "Risk Treatment Plan", type: "e"}
+      ] },
+      { num: "GV.RM-05", deliverables: [
+        {label: "Risk Communication and Escalation Procedure", type: "p"},
+        {label: "Risk Review Meeting Records", type: "e"}
+      ] },
+      { num: "GV.RM-06", deliverables: [
+        {label: "Risk Assessment Methodology", type: "p"},
+        {label: "Cybersecurity Risk Register", type: "e"}
+      ] },
+      { num: "GV.RM-07", deliverables: [
+        {label: "Risk and Opportunity Register", type: "e"},
+        {label: "Improvement Proposals", type: "i"}
+      ] }
     ]
   },
   {
     num: "GV.RR",
     title: "Roles, Responsibilities, and Authorities",
     subs: [
-      { num: "GV.RR-01", deliverables: [] },
-      { num: "GV.RR-02", deliverables: [] },
-      { num: "GV.RR-03", deliverables: [] },
-      { num: "GV.RR-04", deliverables: [] }
+      { num: "GV.RR-01", deliverables: [
+        {label: "Cybersecurity Governance Charter", type: "p"},
+        {label: "Leadership Review Minutes", type: "e"}
+      ] },
+      { num: "GV.RR-02", deliverables: [
+        {label: "Cybersecurity Roles and Responsibilities Matrix", type: "p"},
+        {label: "Role Assignment Records", type: "e"}
+      ] },
+      { num: "GV.RR-03", deliverables: [
+        {label: "Cybersecurity Program Plan and Resourcing", type: "p"},
+        {label: "Approved Budget or Resource Records", type: "e"}
+      ] },
+      { num: "GV.RR-04", deliverables: [
+        {label: "Human Resources Security Policy", type: "p"},
+        {label: "Screening and Onboarding Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "GV.PO",
     title: "Policy",
     subs: [
-      { num: "GV.PO-01", deliverables: [] },
-      { num: "GV.PO-02", deliverables: [] }
+      { num: "GV.PO-01", deliverables: [
+        {label: "Cybersecurity Policy", type: "p"},
+        {label: "Policy Approval and Communication Records", type: "e"}
+      ] },
+      { num: "GV.PO-02", deliverables: [
+        {label: "Policy Review Schedule", type: "p"},
+        {label: "Policy Review and Update Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "GV.OV",
     title: "Oversight",
     subs: [
-      { num: "GV.OV-01", deliverables: [] },
-      { num: "GV.OV-02", deliverables: [] },
-      { num: "GV.OV-03", deliverables: [] }
+      { num: "GV.OV-01", deliverables: [
+        {label: "Governance Review Minutes", type: "e"},
+        {label: "Cybersecurity Program Metrics", type: "i"}
+      ] },
+      { num: "GV.OV-02", deliverables: [
+        {label: "Updated Risk Management Strategy", type: "p"},
+        {label: "Risk Strategy Review Records", type: "e"}
+      ] },
+      { num: "GV.OV-03", deliverables: [
+        {label: "Cybersecurity Performance Reports", type: "e"},
+        {label: "Corrective and Improvement Actions", type: "i"}
+      ] }
     ]
   },
   {
     num: "GV.SC",
     title: "Cybersecurity Supply Chain Risk Management",
     subs: [
-      { num: "GV.SC-01", deliverables: [] },
-      { num: "GV.SC-02", deliverables: [] },
-      { num: "GV.SC-03", deliverables: [] },
-      { num: "GV.SC-04", deliverables: [] },
-      { num: "GV.SC-05", deliverables: [] },
-      { num: "GV.SC-06", deliverables: [] },
-      { num: "GV.SC-07", deliverables: [] },
-      { num: "GV.SC-08", deliverables: [] },
-      { num: "GV.SC-09", deliverables: [] },
-      { num: "GV.SC-10", deliverables: [] }
+      { num: "GV.SC-01", deliverables: [
+        {label: "Supplier Cybersecurity Risk Management Policy", type: "p"},
+        {label: "Supplier Risk Program Records", type: "e"}
+      ] },
+      { num: "GV.SC-02", deliverables: [
+        {label: "Supplier Security Roles and Responsibilities", type: "p"},
+        {label: "Supplier Contact and Escalation List", type: "i"}
+      ] },
+      { num: "GV.SC-03", deliverables: [
+        {label: "Supplier Risk Assessments", type: "e"},
+        {label: "Enterprise Risk Register", type: "e"}
+      ] },
+      { num: "GV.SC-04", deliverables: [
+        {label: "Supplier and Service Inventory", type: "e"},
+        {label: "Supplier Criticality Assessment", type: "i"}
+      ] },
+      { num: "GV.SC-05", deliverables: [
+        {label: "Supplier Security Requirements", type: "p"},
+        {label: "Contracts or Agreements with Security Terms", type: "e"}
+      ] },
+      { num: "GV.SC-06", deliverables: [
+        {label: "Supplier Due Diligence Checklist", type: "p"},
+        {label: "Pre-engagement Assessment Records", type: "e"}
+      ] },
+      { num: "GV.SC-07", deliverables: [
+        {label: "Supplier Risk Register", type: "e"},
+        {label: "Supplier Assessment and Review Records", type: "e"}
+      ] },
+      { num: "GV.SC-08", deliverables: [
+        {label: "Incident Response Plan for Supplier Coordination", type: "p"},
+        {label: "Supplier Incident Exercise Records", type: "e"}
+      ] },
+      { num: "GV.SC-09", deliverables: [
+        {label: "Supplier Monitoring Procedure", type: "p"},
+        {label: "Supplier Performance and Security Review Records", type: "e"}
+      ] },
+      { num: "GV.SC-10", deliverables: [
+        {label: "Supplier Offboarding Requirements", type: "p"},
+        {label: "Supplier Termination and Access Revocation Records", type: "e"}
+      ] }
     ]
   }
 ];
@@ -654,39 +747,102 @@ const nistCsfIdentifyData = [
     num: "ID.AM",
     title: "Asset Management",
     subs: [
-      { num: "ID.AM-01", deliverables: [] },
-      { num: "ID.AM-02", deliverables: [] },
-      { num: "ID.AM-03", deliverables: [] },
-      { num: "ID.AM-04", deliverables: [] },
-      { num: "ID.AM-05", deliverables: [] },
-      { num: "ID.AM-07", deliverables: [] },
-      { num: "ID.AM-08", deliverables: [] }
+      { num: "ID.AM-01", deliverables: [
+        {label: "Hardware Asset Inventory", type: "e"},
+        {label: "Asset Ownership and Status Records", type: "e"}
+      ] },
+      { num: "ID.AM-02", deliverables: [
+        {label: "Software and System Inventory", type: "e"},
+        {label: "Software Ownership and Lifecycle Records", type: "e"}
+      ] },
+      { num: "ID.AM-03", deliverables: [
+        {label: "Network and Data Flow Diagrams", type: "e"},
+        {label: "Network Change Records", type: "e"}
+      ] },
+      { num: "ID.AM-04", deliverables: [
+        {label: "Supplier Services Inventory", type: "e"},
+        {label: "Supplier Service Agreements", type: "e"}
+      ] },
+      { num: "ID.AM-05", deliverables: [
+        {label: "Asset Classification and Criticality Criteria", type: "p"},
+        {label: "Prioritized Asset Inventory", type: "e"}
+      ] },
+      { num: "ID.AM-07", deliverables: [
+        {label: "Data Inventory and Classification", type: "e"},
+        {label: "Data Ownership and Handling Requirements", type: "i"}
+      ] },
+      { num: "ID.AM-08", deliverables: [
+        {label: "Asset Lifecycle Management Procedure", type: "p"},
+        {label: "Acquisition, Change, and Disposal Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "ID.RA",
     title: "Risk Assessment",
     subs: [
-      { num: "ID.RA-01", deliverables: [] },
-      { num: "ID.RA-02", deliverables: [] },
-      { num: "ID.RA-03", deliverables: [] },
-      { num: "ID.RA-04", deliverables: [] },
-      { num: "ID.RA-05", deliverables: [] },
-      { num: "ID.RA-06", deliverables: [] },
-      { num: "ID.RA-07", deliverables: [] },
-      { num: "ID.RA-08", deliverables: [] },
-      { num: "ID.RA-09", deliverables: [] },
-      { num: "ID.RA-10", deliverables: [] }
+      { num: "ID.RA-01", deliverables: [
+        {label: "Vulnerability Management Procedure", type: "p"},
+        {label: "Vulnerability Assessment and Remediation Records", type: "e"}
+      ] },
+      { num: "ID.RA-02", deliverables: [
+        {label: "Threat Intelligence Review Records", type: "e"},
+        {label: "Threat Intelligence Sources and Process", type: "i"}
+      ] },
+      { num: "ID.RA-03", deliverables: [
+        {label: "Threat Assessment", type: "e"},
+        {label: "Threat Register", type: "e"}
+      ] },
+      { num: "ID.RA-04", deliverables: [
+        {label: "Risk Assessment Methodology", type: "p"},
+        {label: "Threat Impact and Likelihood Assessments", type: "e"}
+      ] },
+      { num: "ID.RA-05", deliverables: [
+        {label: "Risk Prioritization Criteria", type: "p"},
+        {label: "Cybersecurity Risk Register", type: "e"}
+      ] },
+      { num: "ID.RA-06", deliverables: [
+        {label: "Risk Treatment Plan", type: "p"},
+        {label: "Risk Response Tracking Records", type: "e"}
+      ] },
+      { num: "ID.RA-07", deliverables: [
+        {label: "Change and Exception Management Procedure", type: "p"},
+        {label: "Risk Exception and Change Records", type: "e"}
+      ] },
+      { num: "ID.RA-08", deliverables: [
+        {label: "Vulnerability Disclosure and Response Procedure", type: "p"},
+        {label: "Vulnerability Intake and Resolution Records", type: "e"}
+      ] },
+      { num: "ID.RA-09", deliverables: [
+        {label: "Supplier and Product Security Assessment Criteria", type: "p"},
+        {label: "Acquisition Assessment Records", type: "e"}
+      ] },
+      { num: "ID.RA-10", deliverables: [
+        {label: "Critical Supplier Assessment Criteria", type: "p"},
+        {label: "Pre-acquisition Supplier Risk Assessments", type: "e"}
+      ] }
     ]
   },
   {
     num: "ID.IM",
     title: "Improvement",
     subs: [
-      { num: "ID.IM-01", deliverables: [] },
-      { num: "ID.IM-02", deliverables: [] },
-      { num: "ID.IM-03", deliverables: [] },
-      { num: "ID.IM-04", deliverables: [] }
+      { num: "ID.IM-01", deliverables: [
+        {label: "Assessment and Audit Findings", type: "e"},
+        {label: "Improvement Action Register", type: "e"}
+      ] },
+      { num: "ID.IM-02", deliverables: [
+        {label: "Security Test and Exercise Reports", type: "e"},
+        {label: "Improvement Action Register", type: "e"}
+      ] },
+      { num: "ID.IM-03", deliverables: [
+        {label: "Operational Review Records", type: "e"},
+        {label: "Process Improvement Actions", type: "e"}
+      ] },
+      { num: "ID.IM-04", deliverables: [
+        {label: "Incident Response and Continuity Plans", type: "p"},
+        {label: "Plan Review and Exercise Records", type: "e"}
+      ] }
     ]
   }
 ];
@@ -696,52 +852,123 @@ const nistCsfProtectData = [
     num: "PR.AA",
     title: "Identity Management, Authentication, and Access Control",
     subs: [
-      { num: "PR.AA-01", deliverables: [] },
-      { num: "PR.AA-02", deliverables: [] },
-      { num: "PR.AA-03", deliverables: [] },
-      { num: "PR.AA-04", deliverables: [] },
-      { num: "PR.AA-05", deliverables: [] },
-      { num: "PR.AA-06", deliverables: [] }
+      { num: "PR.AA-01", deliverables: [
+        {label: "Identity and Access Management Policy", type: "p"},
+        {label: "Account Provisioning and Deprovisioning Records", type: "e"}
+      ] },
+      { num: "PR.AA-02", deliverables: [
+        {label: "Identity Verification Procedure", type: "p"},
+        {label: "Identity Proofing Records", type: "e"}
+      ] },
+      { num: "PR.AA-03", deliverables: [
+        {label: "Authentication Policy", type: "p"},
+        {label: "Authentication Configuration Evidence", type: "e"},
+        {label: "Authentication Controls", type: "o"}
+      ] },
+      { num: "PR.AA-04", deliverables: [
+        {label: "Identity Federation and Assertion Requirements", type: "p"},
+        {label: "Identity Assertion Configuration Evidence", type: "e"}
+      ] },
+      { num: "PR.AA-05", deliverables: [
+        {label: "Access Control Policy", type: "p"},
+        {label: "Access Review and Approval Records", type: "e"}
+      ] },
+      { num: "PR.AA-06", deliverables: [
+        {label: "Physical Access Control Procedure", type: "p"},
+        {label: "Physical Access Logs and Review Records", type: "e"},
+        {label: "Physical Access Controls", type: "o"}
+      ] }
     ]
   },
   {
     num: "PR.AT",
     title: "Awareness and Training",
     subs: [
-      { num: "PR.AT-01", deliverables: [] },
-      { num: "PR.AT-02", deliverables: [] }
+      { num: "PR.AT-01", deliverables: [
+        {label: "Cybersecurity Awareness Policy", type: "p"},
+        {label: "Workforce Awareness and Training Records", type: "e"}
+      ] },
+      { num: "PR.AT-02", deliverables: [
+        {label: "Role-based Security Training Plan", type: "p"},
+        {label: "Specialized Training Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "PR.DS",
     title: "Data Security",
     subs: [
-      { num: "PR.DS-01", deliverables: [] },
-      { num: "PR.DS-02", deliverables: [] },
-      { num: "PR.DS-10", deliverables: [] },
-      { num: "PR.DS-11", deliverables: [] }
+      { num: "PR.DS-01", deliverables: [
+        {label: "Data Classification and Protection Policy", type: "p"},
+        {label: "Data-at-rest Protection Configuration Evidence", type: "e"}
+      ] },
+      { num: "PR.DS-02", deliverables: [
+        {label: "Data Protection and Transfer Requirements", type: "p"},
+        {label: "Data-in-transit Protection Configuration Evidence", type: "e"}
+      ] },
+      { num: "PR.DS-10", deliverables: [
+        {label: "Sensitive Data Handling Requirements", type: "p"},
+        {label: "Data-in-use Protection Evidence", type: "e"}
+      ] },
+      { num: "PR.DS-11", deliverables: [
+        {label: "Backup and Restoration Policy", type: "p"},
+        {label: "Backup and Restoration Test Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "PR.PS",
     title: "Platform Security",
     subs: [
-      { num: "PR.PS-01", deliverables: [] },
-      { num: "PR.PS-02", deliverables: [] },
-      { num: "PR.PS-03", deliverables: [] },
-      { num: "PR.PS-04", deliverables: [] },
-      { num: "PR.PS-05", deliverables: [] },
-      { num: "PR.PS-06", deliverables: [] }
+      { num: "PR.PS-01", deliverables: [
+        {label: "Configuration Management Policy", type: "p"},
+        {label: "Approved Configuration Baselines", type: "e"}
+      ] },
+      { num: "PR.PS-02", deliverables: [
+        {label: "Software Maintenance and Patching Procedure", type: "p"},
+        {label: "Software Update and Removal Records", type: "e"}
+      ] },
+      { num: "PR.PS-03", deliverables: [
+        {label: "Hardware Maintenance Procedure", type: "p"},
+        {label: "Hardware Maintenance and Disposal Records", type: "e"}
+      ] },
+      { num: "PR.PS-04", deliverables: [
+        {label: "Logging and Monitoring Policy", type: "p"},
+        {label: "System Log Samples and Review Records", type: "e"},
+        {label: "Logging and Monitoring Tools", type: "o"}
+      ] },
+      { num: "PR.PS-05", deliverables: [
+        {label: "Software Installation and Execution Policy", type: "p"},
+        {label: "Software Allowlist and Monitoring Evidence", type: "e"}
+      ] },
+      { num: "PR.PS-06", deliverables: [
+        {label: "Secure Development Policy", type: "p"},
+        {label: "Development Security Review and Test Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "PR.IR",
     title: "Technology Infrastructure Resilience",
     subs: [
-      { num: "PR.IR-01", deliverables: [] },
-      { num: "PR.IR-02", deliverables: [] },
-      { num: "PR.IR-03", deliverables: [] },
-      { num: "PR.IR-04", deliverables: [] }
+      { num: "PR.IR-01", deliverables: [
+        {label: "Network Security Policy", type: "p"},
+        {label: "Network Access and Segmentation Evidence", type: "e"},
+        {label: "Network Security Controls", type: "o"}
+      ] },
+      { num: "PR.IR-02", deliverables: [
+        {label: "Environmental Protection Requirements", type: "p"},
+        {label: "Facility Protection and Inspection Records", type: "e"},
+        {label: "Facility Environmental Controls", type: "o"}
+      ] },
+      { num: "PR.IR-03", deliverables: [
+        {label: "Resilience and Continuity Requirements", type: "p"},
+        {label: "Resilience Test and Exercise Records", type: "e"}
+      ] },
+      { num: "PR.IR-04", deliverables: [
+        {label: "Capacity Management Procedure", type: "p"},
+        {label: "Capacity Monitoring and Review Records", type: "e"}
+      ] }
     ]
   }
 ];
@@ -751,23 +978,59 @@ const nistCsfDetectData = [
     num: "DE.CM",
     title: "Continuous Monitoring",
     subs: [
-      { num: "DE.CM-01", deliverables: [] },
-      { num: "DE.CM-02", deliverables: [] },
-      { num: "DE.CM-03", deliverables: [] },
-      { num: "DE.CM-06", deliverables: [] },
-      { num: "DE.CM-09", deliverables: [] }
+      { num: "DE.CM-01", deliverables: [
+        {label: "Network Monitoring Procedure", type: "p"},
+        {label: "Network Monitoring Alerts and Review Records", type: "e"},
+        {label: "Network Monitoring Tools", type: "o"}
+      ] },
+      { num: "DE.CM-02", deliverables: [
+        {label: "Physical Security Monitoring Procedure", type: "p"},
+        {label: "Facility Monitoring Logs and Review Records", type: "e"},
+        {label: "Physical Security Monitoring", type: "o"}
+      ] },
+      { num: "DE.CM-03", deliverables: [
+        {label: "Workforce Activity Monitoring Requirements", type: "p"},
+        {label: "Monitoring Alerts and Investigation Records", type: "e"}
+      ] },
+      { num: "DE.CM-06", deliverables: [
+        {label: "Supplier Monitoring Requirements", type: "p"},
+        {label: "Supplier Service Review Records", type: "e"}
+      ] },
+      { num: "DE.CM-09", deliverables: [
+        {label: "Endpoint and System Monitoring Procedure", type: "p"},
+        {label: "Monitoring Alerts and Review Records", type: "e"},
+        {label: "Endpoint Monitoring Tools", type: "o"}
+      ] }
     ]
   },
   {
     num: "DE.AE",
     title: "Adverse Event Analysis",
     subs: [
-      { num: "DE.AE-02", deliverables: [] },
-      { num: "DE.AE-03", deliverables: [] },
-      { num: "DE.AE-04", deliverables: [] },
-      { num: "DE.AE-06", deliverables: [] },
-      { num: "DE.AE-07", deliverables: [] },
-      { num: "DE.AE-08", deliverables: [] }
+      { num: "DE.AE-02", deliverables: [
+        {label: "Event Analysis Procedure", type: "p"},
+        {label: "Event Investigation Records", type: "e"}
+      ] },
+      { num: "DE.AE-03", deliverables: [
+        {label: "Event Correlation and Analysis Procedure", type: "p"},
+        {label: "Correlated Event Investigation Records", type: "e"}
+      ] },
+      { num: "DE.AE-04", deliverables: [
+        {label: "Incident Impact Assessment Criteria", type: "p"},
+        {label: "Incident Scope and Impact Assessments", type: "e"}
+      ] },
+      { num: "DE.AE-06", deliverables: [
+        {label: "Event Escalation and Notification Procedure", type: "p"},
+        {label: "Event Notification Records", type: "e"}
+      ] },
+      { num: "DE.AE-07", deliverables: [
+        {label: "Threat Intelligence Analysis Procedure", type: "p"},
+        {label: "Threat Context in Event Analysis Records", type: "e"}
+      ] },
+      { num: "DE.AE-08", deliverables: [
+        {label: "Incident Declaration Criteria", type: "p"},
+        {label: "Incident Classification and Declaration Records", type: "e"}
+      ] }
     ]
   }
 ];
@@ -777,37 +1040,76 @@ const nistCsfRespondData = [
     num: "RS.MA",
     title: "Incident Management",
     subs: [
-      { num: "RS.MA-01", deliverables: [] },
-      { num: "RS.MA-02", deliverables: [] },
-      { num: "RS.MA-03", deliverables: [] },
-      { num: "RS.MA-04", deliverables: [] },
-      { num: "RS.MA-05", deliverables: [] }
+      { num: "RS.MA-01", deliverables: [
+        {label: "Incident Response Plan", type: "p"},
+        {label: "Coordinated Response Records", type: "e"}
+      ] },
+      { num: "RS.MA-02", deliverables: [
+        {label: "Incident Triage Procedure", type: "p"},
+        {label: "Incident Intake and Validation Records", type: "e"}
+      ] },
+      { num: "RS.MA-03", deliverables: [
+        {label: "Incident Classification and Prioritization Criteria", type: "p"},
+        {label: "Incident Register", type: "e"}
+      ] },
+      { num: "RS.MA-04", deliverables: [
+        {label: "Incident Escalation Procedure", type: "p"},
+        {label: "Incident Escalation Records", type: "e"}
+      ] },
+      { num: "RS.MA-05", deliverables: [
+        {label: "Incident Recovery Activation Criteria", type: "p"},
+        {label: "Recovery Activation Decision Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "RS.AN",
     title: "Incident Analysis",
     subs: [
-      { num: "RS.AN-03", deliverables: [] },
-      { num: "RS.AN-06", deliverables: [] },
-      { num: "RS.AN-07", deliverables: [] },
-      { num: "RS.AN-08", deliverables: [] }
+      { num: "RS.AN-03", deliverables: [
+        {label: "Incident Investigation Procedure", type: "p"},
+        {label: "Investigation and Root Cause Reports", type: "e"}
+      ] },
+      { num: "RS.AN-06", deliverables: [
+        {label: "Incident Evidence Handling Procedure", type: "p"},
+        {label: "Investigation Activity and Evidence Logs", type: "e"}
+      ] },
+      { num: "RS.AN-07", deliverables: [
+        {label: "Incident Data Collection Procedure", type: "p"},
+        {label: "Collected Incident Data and Integrity Records", type: "e"}
+      ] },
+      { num: "RS.AN-08", deliverables: [
+        {label: "Incident Impact Assessment Criteria", type: "p"},
+        {label: "Incident Magnitude Assessment Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "RS.CO",
     title: "Incident Response Reporting and Communication",
     subs: [
-      { num: "RS.CO-02", deliverables: [] },
-      { num: "RS.CO-03", deliverables: [] }
+      { num: "RS.CO-02", deliverables: [
+        {label: "Incident Notification and Communications Plan", type: "p"},
+        {label: "Stakeholder Notification Records", type: "e"}
+      ] },
+      { num: "RS.CO-03", deliverables: [
+        {label: "Incident Information Sharing Procedure", type: "p"},
+        {label: "Incident Communications and Sharing Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "RS.MI",
     title: "Incident Mitigation",
     subs: [
-      { num: "RS.MI-01", deliverables: [] },
-      { num: "RS.MI-02", deliverables: [] }
+      { num: "RS.MI-01", deliverables: [
+        {label: "Incident Containment Procedure", type: "p"},
+        {label: "Containment Action Records", type: "e"}
+      ] },
+      { num: "RS.MI-02", deliverables: [
+        {label: "Incident Eradication Procedure", type: "p"},
+        {label: "Eradication and Validation Records", type: "e"}
+      ] }
     ]
   }
 ];
@@ -817,20 +1119,44 @@ const nistCsfRecoverData = [
     num: "RC.RP",
     title: "Incident Recovery Plan Execution",
     subs: [
-      { num: "RC.RP-01", deliverables: [] },
-      { num: "RC.RP-02", deliverables: [] },
-      { num: "RC.RP-03", deliverables: [] },
-      { num: "RC.RP-04", deliverables: [] },
-      { num: "RC.RP-05", deliverables: [] },
-      { num: "RC.RP-06", deliverables: [] }
+      { num: "RC.RP-01", deliverables: [
+        {label: "Business and Incident Recovery Plan", type: "p"},
+        {label: "Recovery Activation Records", type: "e"}
+      ] },
+      { num: "RC.RP-02", deliverables: [
+        {label: "Recovery Prioritization Criteria", type: "p"},
+        {label: "Recovery Action Tracking Records", type: "e"}
+      ] },
+      { num: "RC.RP-03", deliverables: [
+        {label: "Backup Integrity Verification Procedure", type: "p"},
+        {label: "Backup Verification Records", type: "e"}
+      ] },
+      { num: "RC.RP-04", deliverables: [
+        {label: "Post-incident Operational Plans", type: "p"},
+        {label: "Critical Service Recovery Priorities", type: "i"}
+      ] },
+      { num: "RC.RP-05", deliverables: [
+        {label: "System Restoration and Validation Procedure", type: "p"},
+        {label: "Restoration and Service Validation Records", type: "e"}
+      ] },
+      { num: "RC.RP-06", deliverables: [
+        {label: "Recovery Completion Criteria", type: "p"},
+        {label: "Recovery Closure and Lessons Learned Records", type: "e"}
+      ] }
     ]
   },
   {
     num: "RC.CO",
     title: "Incident Recovery Communication",
     subs: [
-      { num: "RC.CO-03", deliverables: [] },
-      { num: "RC.CO-04", deliverables: [] }
+      { num: "RC.CO-03", deliverables: [
+        {label: "Recovery Communications Plan", type: "p"},
+        {label: "Recovery Status Updates", type: "e"}
+      ] },
+      { num: "RC.CO-04", deliverables: [
+        {label: "Approved Public Communications Process", type: "p"},
+        {label: "Public Recovery Communications Records", type: "e"}
+      ] }
     ]
   }
 ];
