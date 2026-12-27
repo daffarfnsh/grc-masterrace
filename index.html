@@ -9,6 +9,15 @@
 <body>
 
   <div class="container">
+    <nav class="standards-nav" aria-label="Standards">
+      <button class="standard-tab active" type="button" data-standard-id="iso27001" aria-pressed="true">
+        ISO 27001
+      </button>
+      <button class="standard-tab" type="button" data-standard-id="nistCsf" aria-pressed="false">
+        NIST CSF
+      </button>
+    </nav>
+
     <div class="search-panel" role="search">
       <div class="search-bar" tabindex="-1">
         <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
@@ -27,11 +36,7 @@
 
     <div id="legend-root" class="legend" aria-label="Legend"></div>
 
-    <div class="tree-root-label">Clause</div>
-    <div id="clause-root"></div>
-
-    <div class="tree-root-label" style="margin-top: 2.5rem;">Annex</div>
-    <div id="annex-root"></div>
+    <div id="tree-groups-root"></div>
   </div>
 
   <script src="data.js"></script>

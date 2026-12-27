@@ -578,3 +578,282 @@ const annexData = [
     ]
   }
 ];
+
+const nistCsfGovernData = [
+  {
+    num: "GV.OC",
+    title: "Organizational Context",
+    subs: [
+      { num: "GV.OC-01", deliverables: [] },
+      { num: "GV.OC-02", deliverables: [] },
+      { num: "GV.OC-03", deliverables: [] },
+      { num: "GV.OC-04", deliverables: [] },
+      { num: "GV.OC-05", deliverables: [] }
+    ]
+  },
+  {
+    num: "GV.RM",
+    title: "Risk Management Strategy",
+    subs: [
+      { num: "GV.RM-01", deliverables: [] },
+      { num: "GV.RM-02", deliverables: [] },
+      { num: "GV.RM-03", deliverables: [] },
+      { num: "GV.RM-04", deliverables: [] },
+      { num: "GV.RM-05", deliverables: [] },
+      { num: "GV.RM-06", deliverables: [] },
+      { num: "GV.RM-07", deliverables: [] }
+    ]
+  },
+  {
+    num: "GV.RR",
+    title: "Roles, Responsibilities, and Authorities",
+    subs: [
+      { num: "GV.RR-01", deliverables: [] },
+      { num: "GV.RR-02", deliverables: [] },
+      { num: "GV.RR-03", deliverables: [] },
+      { num: "GV.RR-04", deliverables: [] }
+    ]
+  },
+  {
+    num: "GV.PO",
+    title: "Policy",
+    subs: [
+      { num: "GV.PO-01", deliverables: [] },
+      { num: "GV.PO-02", deliverables: [] }
+    ]
+  },
+  {
+    num: "GV.OV",
+    title: "Oversight",
+    subs: [
+      { num: "GV.OV-01", deliverables: [] },
+      { num: "GV.OV-02", deliverables: [] },
+      { num: "GV.OV-03", deliverables: [] }
+    ]
+  },
+  {
+    num: "GV.SC",
+    title: "Cybersecurity Supply Chain Risk Management",
+    subs: [
+      { num: "GV.SC-01", deliverables: [] },
+      { num: "GV.SC-02", deliverables: [] },
+      { num: "GV.SC-03", deliverables: [] },
+      { num: "GV.SC-04", deliverables: [] },
+      { num: "GV.SC-05", deliverables: [] },
+      { num: "GV.SC-06", deliverables: [] },
+      { num: "GV.SC-07", deliverables: [] },
+      { num: "GV.SC-08", deliverables: [] },
+      { num: "GV.SC-09", deliverables: [] },
+      { num: "GV.SC-10", deliverables: [] }
+    ]
+  }
+];
+
+const nistCsfIdentifyData = [
+  {
+    num: "ID.AM",
+    title: "Asset Management",
+    subs: [
+      { num: "ID.AM-01", deliverables: [] },
+      { num: "ID.AM-02", deliverables: [] },
+      { num: "ID.AM-03", deliverables: [] },
+      { num: "ID.AM-04", deliverables: [] },
+      { num: "ID.AM-05", deliverables: [] },
+      { num: "ID.AM-07", deliverables: [] },
+      { num: "ID.AM-08", deliverables: [] }
+    ]
+  },
+  {
+    num: "ID.RA",
+    title: "Risk Assessment",
+    subs: [
+      { num: "ID.RA-01", deliverables: [] },
+      { num: "ID.RA-02", deliverables: [] },
+      { num: "ID.RA-03", deliverables: [] },
+      { num: "ID.RA-04", deliverables: [] },
+      { num: "ID.RA-05", deliverables: [] },
+      { num: "ID.RA-06", deliverables: [] },
+      { num: "ID.RA-07", deliverables: [] },
+      { num: "ID.RA-08", deliverables: [] },
+      { num: "ID.RA-09", deliverables: [] },
+      { num: "ID.RA-10", deliverables: [] }
+    ]
+  },
+  {
+    num: "ID.IM",
+    title: "Improvement",
+    subs: [
+      { num: "ID.IM-01", deliverables: [] },
+      { num: "ID.IM-02", deliverables: [] },
+      { num: "ID.IM-03", deliverables: [] },
+      { num: "ID.IM-04", deliverables: [] }
+    ]
+  }
+];
+
+const nistCsfProtectData = [
+  {
+    num: "PR.AA",
+    title: "Identity Management, Authentication, and Access Control",
+    subs: [
+      { num: "PR.AA-01", deliverables: [] },
+      { num: "PR.AA-02", deliverables: [] },
+      { num: "PR.AA-03", deliverables: [] },
+      { num: "PR.AA-04", deliverables: [] },
+      { num: "PR.AA-05", deliverables: [] },
+      { num: "PR.AA-06", deliverables: [] }
+    ]
+  },
+  {
+    num: "PR.AT",
+    title: "Awareness and Training",
+    subs: [
+      { num: "PR.AT-01", deliverables: [] },
+      { num: "PR.AT-02", deliverables: [] }
+    ]
+  },
+  {
+    num: "PR.DS",
+    title: "Data Security",
+    subs: [
+      { num: "PR.DS-01", deliverables: [] },
+      { num: "PR.DS-02", deliverables: [] },
+      { num: "PR.DS-10", deliverables: [] },
+      { num: "PR.DS-11", deliverables: [] }
+    ]
+  },
+  {
+    num: "PR.PS",
+    title: "Platform Security",
+    subs: [
+      { num: "PR.PS-01", deliverables: [] },
+      { num: "PR.PS-02", deliverables: [] },
+      { num: "PR.PS-03", deliverables: [] },
+      { num: "PR.PS-04", deliverables: [] },
+      { num: "PR.PS-05", deliverables: [] },
+      { num: "PR.PS-06", deliverables: [] }
+    ]
+  },
+  {
+    num: "PR.IR",
+    title: "Technology Infrastructure Resilience",
+    subs: [
+      { num: "PR.IR-01", deliverables: [] },
+      { num: "PR.IR-02", deliverables: [] },
+      { num: "PR.IR-03", deliverables: [] },
+      { num: "PR.IR-04", deliverables: [] }
+    ]
+  }
+];
+
+const nistCsfDetectData = [
+  {
+    num: "DE.CM",
+    title: "Continuous Monitoring",
+    subs: [
+      { num: "DE.CM-01", deliverables: [] },
+      { num: "DE.CM-02", deliverables: [] },
+      { num: "DE.CM-03", deliverables: [] },
+      { num: "DE.CM-06", deliverables: [] },
+      { num: "DE.CM-09", deliverables: [] }
+    ]
+  },
+  {
+    num: "DE.AE",
+    title: "Adverse Event Analysis",
+    subs: [
+      { num: "DE.AE-02", deliverables: [] },
+      { num: "DE.AE-03", deliverables: [] },
+      { num: "DE.AE-04", deliverables: [] },
+      { num: "DE.AE-06", deliverables: [] },
+      { num: "DE.AE-07", deliverables: [] },
+      { num: "DE.AE-08", deliverables: [] }
+    ]
+  }
+];
+
+const nistCsfRespondData = [
+  {
+    num: "RS.MA",
+    title: "Incident Management",
+    subs: [
+      { num: "RS.MA-01", deliverables: [] },
+      { num: "RS.MA-02", deliverables: [] },
+      { num: "RS.MA-03", deliverables: [] },
+      { num: "RS.MA-04", deliverables: [] },
+      { num: "RS.MA-05", deliverables: [] }
+    ]
+  },
+  {
+    num: "RS.AN",
+    title: "Incident Analysis",
+    subs: [
+      { num: "RS.AN-03", deliverables: [] },
+      { num: "RS.AN-06", deliverables: [] },
+      { num: "RS.AN-07", deliverables: [] },
+      { num: "RS.AN-08", deliverables: [] }
+    ]
+  },
+  {
+    num: "RS.CO",
+    title: "Incident Response Reporting and Communication",
+    subs: [
+      { num: "RS.CO-02", deliverables: [] },
+      { num: "RS.CO-03", deliverables: [] }
+    ]
+  },
+  {
+    num: "RS.MI",
+    title: "Incident Mitigation",
+    subs: [
+      { num: "RS.MI-01", deliverables: [] },
+      { num: "RS.MI-02", deliverables: [] }
+    ]
+  }
+];
+
+const nistCsfRecoverData = [
+  {
+    num: "RC.RP",
+    title: "Incident Recovery Plan Execution",
+    subs: [
+      { num: "RC.RP-01", deliverables: [] },
+      { num: "RC.RP-02", deliverables: [] },
+      { num: "RC.RP-03", deliverables: [] },
+      { num: "RC.RP-04", deliverables: [] },
+      { num: "RC.RP-05", deliverables: [] },
+      { num: "RC.RP-06", deliverables: [] }
+    ]
+  },
+  {
+    num: "RC.CO",
+    title: "Incident Recovery Communication",
+    subs: [
+      { num: "RC.CO-03", deliverables: [] },
+      { num: "RC.CO-04", deliverables: [] }
+    ]
+  }
+];
+
+const standardPages = [
+  {
+    id: "iso27001",
+    treeGroups: [
+      { label: "Clause", data: clauseData },
+      { label: "Annex", data: annexData }
+    ]
+  },
+  {
+    id: "nistCsf",
+    treeGroups: [
+      { label: "Govern", data: nistCsfGovernData },
+      { label: "Identify", data: nistCsfIdentifyData},
+      { label: "Protect", data: nistCsfProtectData},
+      { label: "Detect", data: nistCsfDetectData},
+      { label: "Respond", data: nistCsfRespondData},
+      { label: "Recover", data: nistCsfRecoverData}
+    ]
+  }
+];
+
+let activeStandardId = standardPages[0].id;

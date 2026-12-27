@@ -88,12 +88,12 @@ function renderDeliverables(list) {
   ).join('');
 }
 
-function buildTree(data) {
-  return data.map(clause => buildClauseNode(clause)).join('');
+function buildTree(data, treeIndex) {
+  return data.map(clause => buildClauseNode(clause, treeIndex)).join('');
 }
 
-function buildClauseNode(clause) {
-  const clauseBodyId = `cb-${clause.num}`;
+function buildClauseNode(clause, treeIndex) {
+  const clauseBodyId = `cb-${treeIndex}-${stripHtml(clause.num).replace(/[^a-zA-Z0-9_-]/g, '-')}`;
   return `
     <div class="clause-block">
       <div class="clause-row" data-body-id="${clauseBodyId}">
@@ -101,27 +101,28 @@ function buildClauseNode(clause) {
         <span class="clause-label">${clause.num} · ${clause.title}</span>
       </div>
       <div class="clause-children" id="${clauseBodyId}">
-        ${buildSubList(clause)}
+        ${buildSubList(clause, treeIndex)}
       </div>
     </div>`;
 }
 
-function buildSubList(node) {
+function buildSubList(node, treeIndex) {
   const children = node.subs || node.subsubs || [];
-  return children.map((child, index) => buildSubNode(child, index === children.length - 1)).join('');
+  return children.map((child, index) => buildSubNode(child, index === children.length - 1, treeIndex)).join('');
 }
 
-function buildSubNode(sub, isLast) {
-  const subId = `sd-${sub.num.replace(/\./g, '-')}`;
-  const childBodyId = `sc-${sub.num.replace(/\./g, '-')}`;
-  const childHtml = buildSubList(sub);
+function buildSubNode(sub, isLast, treeIndex) {
+  const subNumId = stripHtml(sub.num).replace(/[^a-zA-Z0-9_-]/g, '-');
+  const subId = `sd-${treeIndex}-${subNumId}`;
+  const childBodyId = `sc-${treeIndex}-${subNumId}`;
+  const childHtml = buildSubList(sub, treeIndex);
   return `
     <div class="sub-block${isLast ? ' last' : ''}">
       <div class="sub-row-wrap">
         <div class="sub-row" data-deliverables-id="${subId}" data-child-body-id="${childBodyId}">
           <i class="sub-arrow">▶</i>
           <span class="sub-num">${sub.num}</span>
-          <span class="sub-label">${sub.title}</span>
+          ${sub.title ? `<span class="sub-label">${sub.title}</span>` : ''}
         </div>
         <div class="deliverables-row" id="${subId}">
           ${renderDeliverables(sub.deliverables)}
@@ -161,9 +162,28 @@ function toggleSub(deliverablesId, childBodyId, row) {
 function renderTree() {
   const searchInput = document.getElementById('site-search');
   const query = searchInput ? searchInput.value : '';
+  const activePage = standardPages.find(page => page.id === activeStandardId);
 
-  document.getElementById('clause-root').innerHTML = buildTree(filterTree(clauseData, query));
-  document.getElementById('annex-root').innerHTML = buildTree(filterTree(annexData, query));
+  document.getElementById('tree-groups-root').innerHTML = activePage.treeGroups.map((group, index) => `
+    <section class="tree-group">
+      <div class="tree-root-label">${group.label}</div>
+      <div class="tree-root">${buildTree(filterTree(group.data, query), index)}</div>
+    </section>
+  `).join('');
+}
+
+function setupStandardNavigation() {
+  document.querySelectorAll('.standard-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      activeStandardId = tab.dataset.standardId;
+      document.querySelectorAll('.standard-tab').forEach(standardTab => {
+        const isActive = standardTab === tab;
+        standardTab.classList.toggle('active', isActive);
+        standardTab.setAttribute('aria-pressed', String(isActive));
+      });
+      renderTree();
+    });
+  });
 }
 
 // Single delegated listener handles all clause/sub toggling, for any
@@ -184,6 +204,7 @@ function setupTreeInteractions() {
 }
 
 renderLegend();
+setupStandardNavigation();
 setupTreeInteractions();
 const searchInput = document.getElementById('site-search');
 if (searchInput) {
